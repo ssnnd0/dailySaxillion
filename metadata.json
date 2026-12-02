@@ -1,0 +1,6 @@
+{
+  "name": "Saxillio",
+  "description": "A Langley High School Saxons daily rarity trivia game inspired by Krillion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
