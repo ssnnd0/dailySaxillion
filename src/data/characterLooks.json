@@ -1,0 +1,53 @@
+{
+  "_readme": "Pixel looks for Otto's friends, the principals. Edit colors here. Staff looks live in staffCharacters.json.",
+  "looks": {
+    "stroud": {
+      "outfit": "blazer", "skin": "#f0c3a0", "hairStyle": "short", "hair": "#3b2d24",
+      "glasses": null, "beard": null,
+      "suit": "#1f2c52", "suitTrim": "#141d38", "pants": "#b8a37c", "shirt": "#f1f4f6",
+      "tie": { "color": "#1d7a45", "accent": "#f5c518", "pattern": "stripe" },
+      "lapel": "normal", "pocketSquare": "#f4f4f0", "buttons": "#f5c518"
+    },
+    "greer": {
+      "outfit": "jacket", "skin": "#f2c9a8", "hairStyle": "bob", "hair": "#5b3a22",
+      "glasses": null, "beard": null,
+      "suit": "#12754a", "suitTrim": "#0a5232", "pants": "#1c1f26", "shirt": "#f6f2ea",
+      "tie": null, "lapel": "normal", "accessory": "lanyard", "buttons": "#f5c518"
+    },
+    "amico": {
+      "outfit": "suit", "skin": "#efc19c", "hairStyle": "swept", "hair": "#b9b8b4",
+      "glasses": null, "beard": null,
+      "suit": "#3a3d44", "suitTrim": "#24262c", "pants": "#3a3d44", "shirt": "#f1f4f6",
+      "tie": { "color": "#c8ccd2", "accent": "#26324f", "pattern": "stripe" },
+      "lapel": "normal", "pocketSquare": "#9fb4d6"
+    },
+    "ragone": {
+      "outfit": "vest", "skin": "#efc3a2", "hairStyle": "short", "hair": "#2a2018",
+      "glasses": null, "beard": null,
+      "suit": "#1f2a24", "suitTrim": "#141c18", "pants": "#232a2c", "shirt": "#fbfbf8",
+      "tie": { "color": "#1d7a45", "accent": "#0f4d27", "pattern": "solid" },
+      "lapel": "narrow", "vest": "#e0b020"
+    },
+    "english": {
+      "outfit": "tweed", "skin": "#efc9a8", "hairStyle": "swept", "hair": "#a9a9a4",
+      "glasses": "#6a5226", "beard": null, "mustache": "#a9a9a4",
+      "suit": "#80704f", "suitTrim": "#5e5038", "pants": "#4e463a", "shirt": "#efe9d8",
+      "tie": { "color": "#6b4a2a", "accent": "#c9a24a", "pattern": "dots" },
+      "lapel": "normal"
+    },
+    "cabelus": {
+      "outfit": "wide70", "skin": "#e9b894", "hairStyle": "swept", "hair": "#2d1c12",
+      "glasses": null, "beard": null, "mustache": "#2d1c12",
+      "suit": "#8e5c26", "suitTrim": "#693f17", "pants": "#8e5c26", "shirt": "#f1e3b8",
+      "tie": { "color": "#d9741c", "accent": "#f5c518", "pattern": "stripe" },
+      "lapel": "wide", "accessory": "whistle"
+    },
+    "hertzler": {
+      "outfit": "heritage", "skin": "#efc3a2", "hairStyle": "swept", "hair": "#8d8d8a",
+      "glasses": "#23201c", "beard": null,
+      "suit": "#262930", "suitTrim": "#15171b", "pants": "#262930", "shirt": "#f6f6f2",
+      "tie": { "color": "#14161a", "accent": "#14161a", "pattern": "solid" },
+      "lapel": "narrow", "accessory": "baton", "pocketSquare": "#f4f4f0"
+    }
+  }
+}

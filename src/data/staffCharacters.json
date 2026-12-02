@@ -1,0 +1,101 @@
+{
+  "_readme": "Edit name, shortName, role and quip to match each person. 'look' controls how the pixel sprite is drawn. hairStyle: bald | balding | short | long. tie.pattern: solid | stripe | dots. outfit: suit | floral.",
+  "characters": [
+    {
+      "id": "staff-1",
+      "name": "Staff Member 1",
+      "shortName": "Staff 1",
+      "role": "Langley Staff",
+      "era": "Current",
+      "quip": "Black suit, sharp glasses, no wasted words.",
+      "accentHex": "#8fb39a",
+      "accessoryLabel": "Black Suit, Glasses & Sage Tie",
+      "look": {
+        "outfit": "suit", "skin": "#f1c7a5", "hairStyle": "bald", "hair": "#8a8178",
+        "glasses": "#2b2d36", "beard": null,
+        "suit": "#1d1e22", "suitTrim": "#0f1013", "pants": "#1d1e22", "shirt": "#f4f4f2",
+        "tie": { "color": "#8fb39a", "accent": "#6f9680", "pattern": "solid" }
+      }
+    },
+    {
+      "id": "staff-2",
+      "name": "Staff Member 2",
+      "shortName": "Staff 2",
+      "role": "Langley Staff",
+      "era": "Current",
+      "quip": "Navy blazer, gold stripes, always smiling.",
+      "accentHex": "#e0c35a",
+      "accessoryLabel": "Navy Blazer & Gold-Striped Tie",
+      "look": {
+        "outfit": "suit", "skin": "#f0c3a0", "hairStyle": "short", "hair": "#b9b8b2",
+        "glasses": null, "beard": null,
+        "suit": "#1f2c52", "suitTrim": "#141d38", "pants": "#b8a37c", "shirt": "#e9eef2",
+        "tie": { "color": "#2b3350", "accent": "#d9bb4a", "pattern": "stripe" }
+      }
+    },
+    {
+      "id": "staff-3",
+      "name": "Staff Member 3",
+      "shortName": "Staff 3",
+      "role": "Langley Staff",
+      "era": "Current",
+      "quip": "Tan suit, mint tie, biggest grin in the hallway.",
+      "accentHex": "#a9d3a0",
+      "accessoryLabel": "Tan Suit & Mint Tie",
+      "look": {
+        "outfit": "suit", "skin": "#f0c3a0", "hairStyle": "balding", "hair": "#6a5a49",
+        "glasses": null, "beard": null,
+        "suit": "#9c8761", "suitTrim": "#7b6a49", "pants": "#9c8761", "shirt": "#f6f4ee",
+        "tie": { "color": "#a9d3a0", "accent": "#86b87d", "pattern": "solid" }
+      }
+    },
+    {
+      "id": "staff-4",
+      "name": "Staff Member 4",
+      "shortName": "Staff 4",
+      "role": "Langley Staff",
+      "era": "Current",
+      "quip": "Charcoal suit, full beard, green dotted tie.",
+      "accentHex": "#8fa64a",
+      "accessoryLabel": "Charcoal Suit, Beard & Green Tie",
+      "look": {
+        "outfit": "suit", "skin": "#efc19c", "hairStyle": "bald", "hair": "#6b4a2f",
+        "glasses": null, "beard": "#6b4a2f",
+        "suit": "#34373f", "suitTrim": "#24262c", "pants": "#34373f", "shirt": "#f4f4f2",
+        "tie": { "color": "#6f8433", "accent": "#a7bf5a", "pattern": "dots" }
+      }
+    },
+    {
+      "id": "staff-5",
+      "name": "Staff Member 5",
+      "shortName": "Staff 5",
+      "role": "Langley Staff",
+      "era": "Current",
+      "quip": "Navy suit, red patterned tie, calm under pressure.",
+      "accentHex": "#c25a6a",
+      "accessoryLabel": "Navy Suit & Red Patterned Tie",
+      "look": {
+        "outfit": "suit", "skin": "#efc3a2", "hairStyle": "balding", "hair": "#4a4a4d",
+        "glasses": null, "beard": null,
+        "suit": "#17224a", "suitTrim": "#0d1530", "pants": "#17224a", "shirt": "#f4f4f2",
+        "tie": { "color": "#8c2a3f", "accent": "#4a6fb0", "pattern": "dots" }
+      }
+    },
+    {
+      "id": "staff-6",
+      "name": "Staff Member 6",
+      "shortName": "Staff 6",
+      "role": "Langley Staff",
+      "era": "Current",
+      "quip": "Silver hair, floral top, notices everything.",
+      "accentHex": "#cfcfd6",
+      "accessoryLabel": "Silver Hair, Glasses & Floral Top",
+      "look": {
+        "outfit": "floral", "skin": "#f0c8a8", "hairStyle": "long", "hair": "#b4b1b0",
+        "glasses": "#2a1f24", "beard": null,
+        "suit": "#17171c", "suitTrim": "#0c0c10", "pants": "#17171c", "shirt": "#f4f4f2",
+        "tie": { "color": "#f4f4f2", "accent": "#f4f4f2", "pattern": "solid" }
+      }
+    }
+  ]
+}

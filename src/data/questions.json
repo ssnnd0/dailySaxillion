@@ -1,0 +1,5115 @@
+[
+  {
+    "id": "teachers-faculty",
+    "category": "Teachers",
+    "prompt": "Name a Langley teacher, director, or administrator.",
+    "sourceNote": "FCPS Langley Staff Directory & The Saxon Scope",
+    "answers": [
+      {
+        "canonical": "Lawrence Stroud",
+        "aliases": [
+          "stroud",
+          "larry stroud",
+          "principal stroud",
+          "mr stroud"
+        ],
+        "tier": "plankton",
+        "fact": "Lawrence \"Larry\" Stroud became principal of Langley High School in November 2024."
+      },
+      {
+        "canonical": "Kimberly Greer",
+        "aliases": [
+          "greer",
+          "principal greer",
+          "ms greer"
+        ],
+        "tier": "too_clever",
+        "fact": "Kimberly Greer served as Langley High School principal starting in 2018."
+      },
+      {
+        "canonical": "Dr. Scott McCormick",
+        "aliases": [
+          "scott mccormick",
+          "mccormick",
+          "doc",
+          "doc mccormick",
+          "dr mccormick"
+        ],
+        "tier": "schooler",
+        "fact": "Known by students as \"Doc,\" Dr. Scott McCormick directs Langley’s acclaimed Orchestra program."
+      },
+      {
+        "canonical": "Doug Martin",
+        "aliases": [
+          "martin",
+          "mr martin",
+          "douglas martin"
+        ],
+        "tier": "schooler",
+        "fact": "Doug Martin leads the Langley Band program, including Wind Symphony and Marching Saxons."
+      },
+      {
+        "canonical": "Brian Kaufman",
+        "aliases": [
+          "kaufman",
+          "mr kaufman"
+        ],
+        "tier": "schooler",
+        "fact": "Brian Kaufman is the Theatre Director leading Saxon Stage."
+      },
+      {
+        "canonical": "Joseph Earley",
+        "aliases": [
+          "earley",
+          "mr earley",
+          "joe earley"
+        ],
+        "tier": "rare",
+        "fact": "Joseph Earley teaches AP World History in Langley’s Social Studies department."
+      },
+      {
+        "canonical": "Pamela Douglas",
+        "aliases": [
+          "douglas",
+          "ms douglas",
+          "pam douglas"
+        ],
+        "tier": "rare",
+        "fact": "Pamela Douglas is a veteran leader in the Langley Math Department."
+      },
+      {
+        "canonical": "Amy He",
+        "aliases": [
+          "he",
+          "ms he"
+        ],
+        "tier": "rare",
+        "fact": "Amy He teaches mathematics at Langley and has been profiled in The Saxon Scope."
+      },
+      {
+        "canonical": "Rebecca Blake",
+        "aliases": [
+          "blake",
+          "ms blake"
+        ],
+        "tier": "deep_cut",
+        "fact": "Rebecca Blake teaches Business and Information Technology after coming from Cooper Middle School."
+      },
+      {
+        "canonical": "Lauren Spiliotopoulos",
+        "aliases": [
+          "spiliotopoulos",
+          "ms spiliotopoulos"
+        ],
+        "tier": "deep_cut",
+        "fact": "Lauren Spiliotopoulos teaches English at Langley High School."
+      },
+      {
+        "canonical": "Ashley Walsh",
+        "aliases": [
+          "walsh",
+          "ms walsh"
+        ],
+        "tier": "deep_cut",
+        "fact": "Ashley Walsh returned to the classroom as Langley’s Latin teacher."
+      },
+      {
+        "canonical": "Brooks Durand",
+        "aliases": [
+          "durand",
+          "mr durand"
+        ],
+        "tier": "deep_cut",
+        "fact": "Mr. Brooks Durand was featured in The Saxon Scope’s \"Under the Iceberg\" faculty series."
+      },
+      {
+        "canonical": "Leah Puhlick",
+        "aliases": [
+          "puhlick",
+          "ms puhlick"
+        ],
+        "tier": "saxillio",
+        "fact": "Leah Puhlick taught Chemistry at Langley for nearly three decades and coached Science Olympiad."
+      },
+      {
+        "canonical": "Andrew Scronce",
+        "aliases": [
+          "scronce",
+          "mr scronce"
+        ],
+        "tier": "saxillio",
+        "fact": "Andrew Scronce sponsors Langley’s Japanese language honor society and program."
+      },
+      {
+        "canonical": "Kristin Munday",
+        "aliases": [
+          "munday",
+          "ms munday"
+        ],
+        "tier": "saxillio",
+        "fact": "Kristin Munday is a Science faculty member and sponsor for Langley Science Bowl."
+      }
+    ]
+  },
+  {
+    "id": "coaches-athletics",
+    "category": "Athletics",
+    "prompt": "Name a Langley Saxons varsity head coach.",
+    "sourceNote": "Langley Athletics & Langley Boosters",
+    "answers": [
+      {
+        "canonical": "Greg Potteiger",
+        "aliases": [
+          "potteiger",
+          "coach potteiger"
+        ],
+        "tier": "plankton",
+        "fact": "Greg Potteiger serves as Head Coach of Langley Saxons Varsity Football."
+      },
+      {
+        "canonical": "Amanda Baker",
+        "aliases": [
+          "baker",
+          "coach baker"
+        ],
+        "tier": "too_clever",
+        "fact": "Amanda Baker coached Langley Girls Basketball to a VHSL State Championship in 2017."
+      },
+      {
+        "canonical": "David Conrow",
+        "aliases": [
+          "conrow",
+          "coach conrow"
+        ],
+        "tier": "schooler",
+        "fact": "David Conrow leads the Langley Saxons Varsity Boys Basketball program."
+      },
+      {
+        "canonical": "Meghan Overend",
+        "aliases": [
+          "overend",
+          "coach overend"
+        ],
+        "tier": "rare",
+        "fact": "Meghan Overend coaches Langley’s championship Swim & Dive teams."
+      },
+      {
+        "canonical": "Stefan Henryson",
+        "aliases": [
+          "henryson",
+          "coach henryson",
+          "mr henryson"
+        ],
+        "tier": "rare",
+        "fact": "Stefan Henryson coached Girls Tennis to three straight Class 6 State Titles and sponsors Key Club."
+      },
+      {
+        "canonical": "Jack Porter",
+        "aliases": [
+          "porter",
+          "coach porter"
+        ],
+        "tier": "deep_cut",
+        "fact": "Jack Porter guided Langley Boys Tennis to back-to-back VHSL Class 6 State Championships."
+      },
+      {
+        "canonical": "Travis Hess",
+        "aliases": [
+          "hess",
+          "coach hess"
+        ],
+        "tier": "deep_cut",
+        "fact": "Travis Hess previously led Langley Boys Basketball through deep Liberty District tournament runs."
+      },
+      {
+        "canonical": "James Parrott",
+        "aliases": [
+          "parrott",
+          "coach parrott"
+        ],
+        "tier": "deep_cut",
+        "fact": "James Parrott has coached Langley’s powerhouse Boys Lacrosse program."
+      },
+      {
+        "canonical": "Billy Wilkerson",
+        "aliases": [
+          "wilkerson",
+          "coach wilkerson"
+        ],
+        "tier": "saxillio",
+        "fact": "Billy Wilkerson served on the Langley Basketball coaching staff featured in The Saxon Scope."
+      },
+      {
+        "canonical": "Jimmy Kaden",
+        "aliases": [
+          "kaden",
+          "coach kaden"
+        ],
+        "tier": "saxillio",
+        "fact": "Jimmy Kaden is a longtime coach with Langley Saxons Boys Lacrosse."
+      }
+    ]
+  },
+  {
+    "id": "langley-clubs",
+    "category": "Clubs",
+    "prompt": "Name a Langley club or honor society.",
+    "sourceNote": "Langley Student Activities Directory",
+    "answers": [
+      {
+        "canonical": "Model United Nations",
+        "aliases": [
+          "model un",
+          "mun",
+          "langley mun"
+        ],
+        "tier": "plankton",
+        "fact": "Langley Model UN hosts VIMUNC, drawing hundreds of delegates from across the region."
+      },
+      {
+        "canonical": "National Honor Society",
+        "aliases": [
+          "nhs",
+          "honor society"
+        ],
+        "tier": "plankton",
+        "fact": "National Honor Society is one of Langley’s largest academic and service organizations."
+      },
+      {
+        "canonical": "Saxon Robotics (FRC 611)",
+        "aliases": [
+          "robotics",
+          "saxon robotics",
+          "robotics club",
+          "frc 611",
+          "team 611"
+        ],
+        "tier": "too_clever",
+        "fact": "Established in 2001, Saxon Robotics (FRC Team 611) builds competition robots for FIRST districts."
+      },
+      {
+        "canonical": "Science Olympiad",
+        "aliases": [
+          "scioly",
+          "science olympiad club"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley’s Division C Science Olympiad team regularly advances to Virginia State and National finals."
+      },
+      {
+        "canonical": "Key Club",
+        "aliases": [
+          "key"
+        ],
+        "tier": "schooler",
+        "fact": "Key Club organizes student-led community service projects across McLean and Northern Virginia."
+      },
+      {
+        "canonical": "Best Buddies",
+        "aliases": [
+          "best buddies club"
+        ],
+        "tier": "schooler",
+        "fact": "Sponsored by Terry Freeman, Best Buddies builds one-to-one friendships for students with intellectual disabilities."
+      },
+      {
+        "canonical": "Debate",
+        "aliases": [
+          "debate team",
+          "debate club",
+          "speech and debate"
+        ],
+        "tier": "schooler",
+        "fact": "Langley Debate competes in Congressional, Lincoln-Douglas, and Policy debate formats."
+      },
+      {
+        "canonical": "Chess Club",
+        "aliases": [
+          "chess"
+        ],
+        "tier": "schooler",
+        "fact": "Chess Club hosts popular school-wide blitz and bughouse tournaments at Langley."
+      },
+      {
+        "canonical": "Quiz Bowl",
+        "aliases": [
+          "scholastic bowl",
+          "academic team"
+        ],
+        "tier": "rare",
+        "fact": "Quiz Bowl / Scholastic Bowl competes in VHSL academic trivia matches across Fairfax County."
+      },
+      {
+        "canonical": "HOSA",
+        "aliases": [
+          "hosa future health professionals",
+          "future health professionals"
+        ],
+        "tier": "rare",
+        "fact": "Sponsored by Tracy Grant, HOSA prepares Langley students for careers in medicine and healthcare."
+      },
+      {
+        "canonical": "Saxons Go Green",
+        "aliases": [
+          "environmental club",
+          "go green"
+        ],
+        "tier": "rare",
+        "fact": "Saxons Go Green partners with Clean Fairfax on sustainability drives and campus cleanups."
+      },
+      {
+        "canonical": "CyberPatriot",
+        "aliases": [
+          "cyber patriot",
+          "cybersecurity club"
+        ],
+        "tier": "deep_cut",
+        "fact": "Sponsored by Maria Beldon, Langley CyberPatriot trains students in national cyber defense competitions."
+      },
+      {
+        "canonical": "Astronomy Club",
+        "aliases": [
+          "astronomy"
+        ],
+        "tier": "deep_cut",
+        "fact": "Astronomy Club explores space exploration news and astrophotography."
+      },
+      {
+        "canonical": "Biology Olympiad Club",
+        "aliases": [
+          "bio olympiad",
+          "biology olympiad",
+          "usabo"
+        ],
+        "tier": "deep_cut",
+        "fact": "The Biology Olympiad Club prepares students for the rigorous USA Biology Olympiad exams."
+      },
+      {
+        "canonical": "South Asian Student Association",
+        "aliases": [
+          "sasa",
+          "south asian club"
+        ],
+        "tier": "deep_cut",
+        "fact": "SASA celebrates South Asian heritage and hosts cultural showcases at Langley."
+      },
+      {
+        "canonical": "M.E.T.A.",
+        "aliases": [
+          "meta",
+          "meta club"
+        ],
+        "tier": "saxillio",
+        "fact": "M.E.T.A. is a specialized STEM and engineering student exploration club at Langley."
+      },
+      {
+        "canonical": "Model Judiciary",
+        "aliases": [
+          "ymca model judiciary"
+        ],
+        "tier": "saxillio",
+        "fact": "Model Judiciary lets Langley students argue appellate and trial cases in simulated courts."
+      },
+      {
+        "canonical": "Relay For Life",
+        "aliases": [
+          "relay for life club"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley’s student-run Relay For Life chapter raises major funds for cancer research every spring."
+      }
+    ]
+  },
+  {
+    "id": "langley-sports",
+    "category": "Athletics",
+    "prompt": "Name a Langley Saxons varsity sport.",
+    "sourceNote": "VHSL Liberty District & Langley Athletics",
+    "answers": [
+      {
+        "canonical": "Football",
+        "aliases": [
+          "varsity football",
+          "american football"
+        ],
+        "tier": "plankton",
+        "fact": "Friday night football games draw massive Saxon student sections to the Langley stadium."
+      },
+      {
+        "canonical": "Basketball",
+        "aliases": [
+          "boys basketball",
+          "girls basketball"
+        ],
+        "tier": "plankton",
+        "fact": "Langley Girls Basketball won the 2017 VHSL State Title, while Boys Basketball owns multiple region banners."
+      },
+      {
+        "canonical": "Lacrosse",
+        "aliases": [
+          "boys lacrosse",
+          "girls lacrosse",
+          "lax"
+        ],
+        "tier": "too_clever",
+        "fact": "Both Boys and Girls Lacrosse are perennial Virginia state championship powerhouses."
+      },
+      {
+        "canonical": "Soccer",
+        "aliases": [
+          "boys soccer",
+          "girls soccer"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley Soccer competes every spring in the VHSL Class 6 Liberty District."
+      },
+      {
+        "canonical": "Baseball",
+        "aliases": [
+          "varsity baseball"
+        ],
+        "tier": "schooler",
+        "fact": "Spring varsity baseball takes on cross-town rival McLean in packed Liberty District matchups."
+      },
+      {
+        "canonical": "Softball",
+        "aliases": [
+          "varsity softball"
+        ],
+        "tier": "schooler",
+        "fact": "Langley Varsity Softball competes each spring in Region 6D."
+      },
+      {
+        "canonical": "Track and Field",
+        "aliases": [
+          "track",
+          "outdoor track",
+          "indoor track"
+        ],
+        "tier": "schooler",
+        "fact": "Langley competes in both Winter Indoor Track and Spring Outdoor Track & Field."
+      },
+      {
+        "canonical": "Cross Country",
+        "aliases": [
+          "xc",
+          "cc"
+        ],
+        "tier": "schooler",
+        "fact": "Fall Cross Country runners train along McLean trails and compete at Burke Lake Park."
+      },
+      {
+        "canonical": "Swimming and Diving",
+        "aliases": [
+          "swim",
+          "swimming",
+          "swim and dive",
+          "dive",
+          "diving"
+        ],
+        "tier": "rare",
+        "fact": "Langley Boys Swim & Dive captured back-to-back Class 6 State Championships in 2023 and 2024."
+      },
+      {
+        "canonical": "Tennis",
+        "aliases": [
+          "boys tennis",
+          "girls tennis"
+        ],
+        "tier": "rare",
+        "fact": "Both Boys and Girls Tennis won Virginia Class 6 State Titles simultaneously in June 2024."
+      },
+      {
+        "canonical": "Field Hockey",
+        "aliases": [
+          "fh"
+        ],
+        "tier": "rare",
+        "fact": "Langley Field Hockey competes each fall under the stadium lights in the Liberty District."
+      },
+      {
+        "canonical": "Volleyball",
+        "aliases": [
+          "girls volleyball",
+          "boys volleyball"
+        ],
+        "tier": "rare",
+        "fact": "Langley Volleyball is a staple fall program in the Saxon gym."
+      },
+      {
+        "canonical": "Crew",
+        "aliases": [
+          "rowing",
+          "sailing",
+          "langley crew"
+        ],
+        "tier": "deep_cut",
+        "fact": "Langley Crew rows on the Potomac and holds multiple Virginia Scholastic Rowing championships."
+      },
+      {
+        "canonical": "Wrestling",
+        "aliases": [
+          "varsity wrestling"
+        ],
+        "tier": "deep_cut",
+        "fact": "Winter varsity wrestling competes in grueling Liberty District duals and regionals."
+      },
+      {
+        "canonical": "Golf",
+        "aliases": [
+          "varsity golf"
+        ],
+        "tier": "deep_cut",
+        "fact": "Langley Golf tees off in the early fall season as one of the first VHSL sports to crown state champs."
+      },
+      {
+        "canonical": "Gymnastics",
+        "aliases": [
+          "varsity gymnastics"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley’s winter gymnastics team competes in floor, vault, bars, and beam across Northern Region."
+      },
+      {
+        "canonical": "Ice Hockey",
+        "aliases": [
+          "hockey",
+          "club ice hockey"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley Ice Hockey battles Northern Virginia rivals on the ice each winter."
+      },
+      {
+        "canonical": "Flag Football",
+        "aliases": [
+          "girls flag football"
+        ],
+        "tier": "saxillio",
+        "fact": "Flag Football is one of the newest fall sports additions on the Langley athletics roster."
+      }
+    ]
+  },
+  {
+    "id": "state-champions",
+    "category": "Athletics",
+    "prompt": "Name a Langley sport with a State or Rowing Championship.",
+    "sourceNote": "VHSL Championship Records",
+    "answers": [
+      {
+        "canonical": "Boys Lacrosse",
+        "aliases": [
+          "lacrosse",
+          "lax"
+        ],
+        "tier": "plankton",
+        "fact": "Boys Lacrosse dominated Virginia with four straight state championships from 2009 to 2012."
+      },
+      {
+        "canonical": "Girls Lacrosse",
+        "aliases": [
+          "women lacrosse"
+        ],
+        "tier": "too_clever",
+        "fact": "Girls Lacrosse won VHSL State Championships in 2010, 2017, 2019, 2021, and 2022."
+      },
+      {
+        "canonical": "Swimming and Diving",
+        "aliases": [
+          "swim",
+          "swimming",
+          "swim and dive",
+          "boys swim",
+          "boys swimming"
+        ],
+        "tier": "schooler",
+        "fact": "Boys Swim & Dive captured consecutive VHSL Class 6 State Titles in 2023 and 2024."
+      },
+      {
+        "canonical": "Girls Tennis",
+        "aliases": [
+          "tennis"
+        ],
+        "tier": "rare",
+        "fact": "Girls Tennis achieved a historic three-peat of Class 6 State Championships through 2024."
+      },
+      {
+        "canonical": "Boys Tennis",
+        "aliases": [
+          "men tennis"
+        ],
+        "tier": "rare",
+        "fact": "Boys Tennis won back-to-back Class 6 State Championships in 2023 and 2024."
+      },
+      {
+        "canonical": "Girls Basketball",
+        "aliases": [
+          "basketball"
+        ],
+        "tier": "deep_cut",
+        "fact": "Led by Coach Amanda Baker, Girls Basketball captured the 2017 VHSL State Championship."
+      },
+      {
+        "canonical": "Crew",
+        "aliases": [
+          "rowing",
+          "langley crew"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley Crew won Virginia Scholastic Rowing championship banners in 2002, 2012, 2013, and 2014."
+      }
+    ]
+  },
+  {
+    "id": "ap-courses",
+    "category": "Courses",
+    "prompt": "Name an AP course offered at Langley.",
+    "sourceNote": "FCPS Langley Course Catalog",
+    "answers": [
+      {
+        "canonical": "AP Calculus BC",
+        "aliases": [
+          "calc bc",
+          "calculus bc",
+          "ap calc",
+          "ap calculus",
+          "ap calculus ab",
+          "calc ab"
+        ],
+        "tier": "plankton",
+        "fact": "AP Calculus AB and BC anchor Langley’s upper-level mathematics curriculum."
+      },
+      {
+        "canonical": "AP US History",
+        "aliases": [
+          "apush",
+          "us history",
+          "ap united states history"
+        ],
+        "tier": "plankton",
+        "fact": "AP US History (APUSH) is a signature junior-year social studies course at Langley."
+      },
+      {
+        "canonical": "AP Biology",
+        "aliases": [
+          "ap bio",
+          "biology"
+        ],
+        "tier": "too_clever",
+        "fact": "AP Biology is one of Langley’s most popular advanced lab sciences."
+      },
+      {
+        "canonical": "AP Chemistry",
+        "aliases": [
+          "ap chem",
+          "chemistry"
+        ],
+        "tier": "too_clever",
+        "fact": "AP Chemistry challenges students with college-level kinetics, equilibrium, and lab work."
+      },
+      {
+        "canonical": "AP Psychology",
+        "aliases": [
+          "ap psych",
+          "psychology"
+        ],
+        "tier": "schooler",
+        "fact": "AP Psychology explores cognitive science, behavior, and clinical neuroscience."
+      },
+      {
+        "canonical": "AP Computer Science",
+        "aliases": [
+          "ap cs",
+          "ap csa",
+          "ap csp",
+          "ap computer science a",
+          "ap computer science principles"
+        ],
+        "tier": "schooler",
+        "fact": "Langley offers both AP Computer Science Principles and Java-based AP Computer Science A."
+      },
+      {
+        "canonical": "AP Physics",
+        "aliases": [
+          "ap physics 1",
+          "ap physics c",
+          "physics c"
+        ],
+        "tier": "schooler",
+        "fact": "Langley offers algebra-based and calculus-based AP Physics pathways."
+      },
+      {
+        "canonical": "AP Statistics",
+        "aliases": [
+          "ap stat",
+          "ap stats",
+          "statistics"
+        ],
+        "tier": "rare",
+        "fact": "AP Statistics equips students with probability, experimental design, and data inference."
+      },
+      {
+        "canonical": "AP Comparative Government",
+        "aliases": [
+          "ap comp gov",
+          "comp gov",
+          "comparative government",
+          "ap us government",
+          "ap gov"
+        ],
+        "tier": "rare",
+        "fact": "Senior AP Government classes participate in Langley’s decades-old Case Day Supreme Court simulation."
+      },
+      {
+        "canonical": "AP European History",
+        "aliases": [
+          "ap euro",
+          "euro",
+          "european history"
+        ],
+        "tier": "deep_cut",
+        "fact": "AP European History traces Renaissance to modern European political and cultural history."
+      },
+      {
+        "canonical": "AP Art History",
+        "aliases": [
+          "art history",
+          "apah"
+        ],
+        "tier": "deep_cut",
+        "fact": "AP Art History explores 250 canonical global works of architecture, painting, and sculpture."
+      },
+      {
+        "canonical": "AP Studio Art",
+        "aliases": [
+          "studio art",
+          "ap 2d art",
+          "ap drawing"
+        ],
+        "tier": "deep_cut",
+        "fact": "AP Studio Art students build curated portfolios evaluated by the College Board."
+      },
+      {
+        "canonical": "AP Seminar",
+        "aliases": [
+          "seminar"
+        ],
+        "tier": "saxillio",
+        "fact": "AP Seminar is Year 1 of Langley’s AP Capstone Diploma research sequence."
+      },
+      {
+        "canonical": "AP Research",
+        "aliases": [
+          "research",
+          "ap capstone"
+        ],
+        "tier": "saxillio",
+        "fact": "AP Research culminates the AP Capstone track with an independent year-long academic thesis."
+      }
+    ]
+  },
+  {
+    "id": "world-languages",
+    "category": "Courses",
+    "prompt": "Name a World Language taught at Langley.",
+    "sourceNote": "FCPS Langley World Languages",
+    "answers": [
+      {
+        "canonical": "Spanish",
+        "aliases": [
+          "espanol",
+          "ap spanish"
+        ],
+        "tier": "plankton",
+        "fact": "Spanish is the largest world language track at Langley, spanning Levels 1 through AP."
+      },
+      {
+        "canonical": "French",
+        "aliases": [
+          "francais",
+          "ap french"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley’s French program includes an active French Honor Society sponsored by Jenica Bharucha."
+      },
+      {
+        "canonical": "Latin",
+        "aliases": [
+          "ap latin"
+        ],
+        "tier": "schooler",
+        "fact": "Langley’s Latin program explores Roman history, Vergil, and classical mythology."
+      },
+      {
+        "canonical": "Chinese",
+        "aliases": [
+          "mandarin",
+          "mandarin chinese",
+          "ap chinese"
+        ],
+        "tier": "rare",
+        "fact": "Chinese is taught through advanced levels alongside the Chinese Honor Society."
+      },
+      {
+        "canonical": "German",
+        "aliases": [
+          "deutsch",
+          "ap german"
+        ],
+        "tier": "deep_cut",
+        "fact": "Langley’s German track includes an active honor society sponsored by Glenn Rife."
+      },
+      {
+        "canonical": "Japanese",
+        "aliases": [
+          "ap japanese"
+        ],
+        "tier": "deep_cut",
+        "fact": "Langley is one of the select Fairfax County high schools offering a full Japanese language track."
+      },
+      {
+        "canonical": "Russian",
+        "aliases": [
+          "russian language"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley is regionally noted for offering Russian alongside its East Asian and European tracks."
+      }
+    ]
+  },
+  {
+    "id": "performing-arts",
+    "category": "Courses",
+    "prompt": "Name a Langley performing arts group or ensemble.",
+    "sourceNote": "Langley Band, Orchestra & Saxon Stage",
+    "answers": [
+      {
+        "canonical": "Saxon Stage",
+        "aliases": [
+          "theatre",
+          "theater",
+          "drama",
+          "langley theatre"
+        ],
+        "tier": "plankton",
+        "fact": "Saxon Stage is Langley’s award-winning theatre program, earning frequent Cappies nominations."
+      },
+      {
+        "canonical": "Jazz Band",
+        "aliases": [
+          "8th period jazz",
+          "langley jazz"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley’s 8th-period Jazz Band has earned top honors at state and national festivals."
+      },
+      {
+        "canonical": "Wind Symphony",
+        "aliases": [
+          "band",
+          "symphonic band"
+        ],
+        "tier": "schooler",
+        "fact": "Wind Symphony is the premier concert band ensemble at Langley High School."
+      },
+      {
+        "canonical": "Wind Ensemble",
+        "aliases": [
+          "concert wind ensemble"
+        ],
+        "tier": "rare",
+        "fact": "Wind Ensemble performs advanced wind band repertoire at VMEA and regional assessments."
+      },
+      {
+        "canonical": "Philharmonic Orchestra",
+        "aliases": [
+          "orchestra",
+          "philharmonic",
+          "langley orchestra"
+        ],
+        "tier": "rare",
+        "fact": "The audition-only Philharmonic Orchestra is the pinnacle of Dr. McCormick’s orchestra program."
+      },
+      {
+        "canonical": "Percussion Ensemble",
+        "aliases": [
+          "percussion",
+          "drumline"
+        ],
+        "tier": "deep_cut",
+        "fact": "Langley’s Percussion Ensemble showcases mallet, timpani, and rhythmic chamber works."
+      },
+      {
+        "canonical": "Technical Theatre",
+        "aliases": [
+          "tech theatre",
+          "tech theater",
+          "stage crew"
+        ],
+        "tier": "saxillio",
+        "fact": "Technical Theatre classes train students in lighting, sound engineering, and set construction for Saxon Stage."
+      }
+    ]
+  },
+  {
+    "id": "campus-traditions",
+    "category": "Traditions",
+    "prompt": "Name a Langley landmark, tradition, or rivalry icon.",
+    "sourceNote": "The Saxon Scope & Campus Archives",
+    "answers": [
+      {
+        "canonical": "Otto the Saxon",
+        "aliases": [
+          "otto",
+          "the saxon",
+          "saxons",
+          "saxon"
+        ],
+        "tier": "plankton",
+        "fact": "Otto the Saxon is Langley’s green-and-gold mascot."
+      },
+      {
+        "canonical": "McLean High School",
+        "aliases": [
+          "mclean",
+          "highlanders",
+          "mclean highlanders"
+        ],
+        "tier": "too_clever",
+        "fact": "Cross-town rival McLean High School (the Highlanders) faces Langley in every major sport."
+      },
+      {
+        "canonical": "The Saxon Scope",
+        "aliases": [
+          "saxon scope",
+          "newspaper",
+          "school newspaper"
+        ],
+        "tier": "schooler",
+        "fact": "The Saxon Scope is Langley’s award-winning student-run print and digital newspaper."
+      },
+      {
+        "canonical": "Langley Hall",
+        "aliases": [
+          "main entrance",
+          "glass entrance",
+          "atrium"
+        ],
+        "tier": "rare",
+        "fact": "Langley Hall is the modernized multi-story glass main entrance and lobby added in the 2017 renovation."
+      },
+      {
+        "canonical": "Chain Bridge Cup",
+        "aliases": [
+          "rotary cup",
+          "rivalry cup"
+        ],
+        "tier": "rare",
+        "fact": "The Chain Bridge Cup is the annual all-sports rivalry trophy contested between Langley and McLean."
+      },
+      {
+        "canonical": "VIMUNC",
+        "aliases": [
+          "virginia invitational model un",
+          "virginia invitational"
+        ],
+        "tier": "deep_cut",
+        "fact": "VIMUNC (Virginia Invitational Model UN Conference) is hosted on campus by Langley MUN."
+      },
+      {
+        "canonical": "Case Day",
+        "aliases": [
+          "supreme court simulation"
+        ],
+        "tier": "deep_cut",
+        "fact": "Case Day is a multi-decade Langley AP Government tradition where seniors argue Supreme Court cases."
+      },
+      {
+        "canonical": "Bands on the Run",
+        "aliases": [
+          "bands on the run 5k"
+        ],
+        "tier": "saxillio",
+        "fact": "Bands on the Run is the annual spring 5K fundraiser hosted jointly by Langley HS and Cooper Middle School."
+      },
+      {
+        "canonical": "6520 Georgetown Pike",
+        "aliases": [
+          "georgetown pike",
+          "6520"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley High School has stood at 6520 Georgetown Pike in McLean, Virginia since opening in 1965."
+      }
+    ]
+  },
+  {
+    "id": "faculty-sponsors",
+    "category": "Teachers",
+    "prompt": "Name a Langley club sponsor or World Language teacher.",
+    "sourceNote": "Langley Club & Honor Society Directory",
+    "answers": [
+      {
+        "canonical": "Stefan Henryson",
+        "aliases": [
+          "henryson",
+          "mr henryson"
+        ],
+        "tier": "plankton",
+        "fact": "Stefan Henryson sponsors Key Club in addition to coaching Langley Girls Tennis."
+      },
+      {
+        "canonical": "Terry Freeman",
+        "aliases": [
+          "freeman",
+          "ms freeman",
+          "mr freeman"
+        ],
+        "tier": "too_clever",
+        "fact": "Terry Freeman serves as the faculty sponsor for Langley’s Best Buddies chapter."
+      },
+      {
+        "canonical": "Tracy Grant",
+        "aliases": [
+          "grant",
+          "ms grant"
+        ],
+        "tier": "schooler",
+        "fact": "Tracy Grant is the faculty sponsor for HOSA (Future Health Professionals)."
+      },
+      {
+        "canonical": "Maria Beldon",
+        "aliases": [
+          "beldon",
+          "ms beldon"
+        ],
+        "tier": "rare",
+        "fact": "Maria Beldon sponsors Langley’s CyberPatriot cybersecurity team."
+      },
+      {
+        "canonical": "Jing Feng",
+        "aliases": [
+          "feng",
+          "ms feng"
+        ],
+        "tier": "rare",
+        "fact": "Jing Feng teaches Chinese and advises the Chinese Honor Society."
+      },
+      {
+        "canonical": "Glenn Rife",
+        "aliases": [
+          "rife",
+          "mr rife"
+        ],
+        "tier": "deep_cut",
+        "fact": "Glenn Rife advises Langley’s German program and honor society."
+      },
+      {
+        "canonical": "Jenica Bharucha",
+        "aliases": [
+          "bharucha",
+          "ms bharucha"
+        ],
+        "tier": "deep_cut",
+        "fact": "Jenica Bharucha sponsors the French Honor Society at Langley."
+      },
+      {
+        "canonical": "Ronni Chern",
+        "aliases": [
+          "chern",
+          "ms chern"
+        ],
+        "tier": "saxillio",
+        "fact": "Ronni Chern is an English faculty member and longtime student activity/publication sponsor."
+      },
+      {
+        "canonical": "Jennifer Stocks",
+        "aliases": [
+          "stocks",
+          "ms stocks"
+        ],
+        "tier": "saxillio",
+        "fact": "Jennifer Stocks sponsors STEM and science competitions at Langley."
+      }
+    ]
+  },
+  {
+    "id": "notable-alumni",
+    "category": "Traditions",
+    "prompt": "Name a notable Langley alum or milestone year.",
+    "sourceNote": "Langley Alumni & History Archives",
+    "answers": [
+      {
+        "canonical": "Ross Butler",
+        "aliases": [
+          "butler"
+        ],
+        "tier": "plankton",
+        "fact": "Actor Ross Butler (13 Reasons Why, Shazam!) graduated from Langley High School."
+      },
+      {
+        "canonical": "1965",
+        "aliases": [
+          "opened 1965",
+          "founded 1965"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley High School originally opened its doors in McLean in 1965."
+      },
+      {
+        "canonical": "Steve Czaban",
+        "aliases": [
+          "czaban"
+        ],
+        "tier": "schooler",
+        "fact": "Sports radio broadcaster Steve Czaban is a Langley High School alumnus."
+      },
+      {
+        "canonical": "2017",
+        "aliases": [
+          "renovation 2017"
+        ],
+        "tier": "rare",
+        "fact": "The comprehensive Langley High School renovation and Langley Hall opened around 2017."
+      },
+      {
+        "canonical": "Paula Cale",
+        "aliases": [
+          "cale"
+        ],
+        "tier": "deep_cut",
+        "fact": "Actress Paula Cale (star of NBC’s Providence) attended Langley High School."
+      },
+      {
+        "canonical": "Dede Byrne",
+        "aliases": [
+          "sister dede",
+          "byrne",
+          "deirdre byrne"
+        ],
+        "tier": "saxillio",
+        "fact": "Dr. Dede Byrne—surgeon, retired military colonel, and religious sister—is a Langley alumna."
+      }
+    ]
+  },
+  {
+    "id": "langley-principals",
+    "category": "Traditions",
+    "prompt": "Name a current or past principal of Langley High School.",
+    "sourceNote": "FCPS & Langley High School Principal Archives",
+    "answers": [
+      {
+        "canonical": "Lawrence Stroud",
+        "aliases": [
+          "stroud",
+          "larry stroud",
+          "principal stroud"
+        ],
+        "tier": "plankton",
+        "fact": "Lawrence Stroud took office as Langley High School principal in November 2024."
+      },
+      {
+        "canonical": "Kimberly Greer",
+        "aliases": [
+          "greer",
+          "principal greer"
+        ],
+        "tier": "too_clever",
+        "fact": "Kimberly Greer served as principal of Langley from 2018 to 2024."
+      },
+      {
+        "canonical": "Fred Amico",
+        "aliases": [
+          "amico",
+          "principal amico"
+        ],
+        "tier": "schooler",
+        "fact": "Fred Amico led Langley High School from 2015 through his 2018 retirement."
+      },
+      {
+        "canonical": "Matt Ragone",
+        "aliases": [
+          "ragone",
+          "matthew ragone",
+          "dr ragone",
+          "principal ragone"
+        ],
+        "tier": "rare",
+        "fact": "Dr. Matt Ragone served as principal from 2008 until December 2014."
+      },
+      {
+        "canonical": "Bruce Butler",
+        "aliases": [
+          "butler",
+          "principal butler"
+        ],
+        "tier": "deep_cut",
+        "fact": "Bruce Butler stepped in as interim principal during the 2014–2015 school year."
+      },
+      {
+        "canonical": "John English",
+        "aliases": [
+          "english",
+          "john j english",
+          "dr english",
+          "principal english"
+        ],
+        "tier": "deep_cut",
+        "fact": "Dr. John J. English Jr. led Langley High School starting in the mid-1990s."
+      },
+      {
+        "canonical": "Thomas Cabelus",
+        "aliases": [
+          "cabelus",
+          "tom cabelus",
+          "principal cabelus"
+        ],
+        "tier": "saxillio",
+        "fact": "Thomas Cabelus served as Langley principal from 1971 to 1980."
+      },
+      {
+        "canonical": "Elam K. Hertzler",
+        "aliases": [
+          "hertzler",
+          "elam hertzler",
+          "principal hertzler"
+        ],
+        "tier": "saxillio",
+        "fact": "Founding principal Elam K. Hertzler opened Langley in September 1965; Hertzler Hall honors his legacy."
+      }
+    ]
+  },
+  {
+    "id": "fcps-high-schools",
+    "category": "Community",
+    "prompt": "Name a Fairfax County Public Schools high school.",
+    "sourceNote": "Fairfax County Public Schools",
+    "answers": [
+      {
+        "canonical": "McLean High School",
+        "aliases": [
+          "mclean",
+          "mclean hs",
+          "mclean high",
+          "highlanders"
+        ],
+        "tier": "plankton",
+        "fact": "McLean High School is Langley's closest rival. Its teams are the Highlanders, a match for Langley's Saxons."
+      },
+      {
+        "canonical": "Thomas Jefferson High School for Science and Technology",
+        "aliases": [
+          "tj",
+          "tjhsst",
+          "thomas jefferson",
+          "jefferson"
+        ],
+        "tier": "too_clever",
+        "fact": "TJ is the FCPS magnet school that U.S. News ranked first in Virginia, just ahead of Langley, in 2021."
+      },
+      {
+        "canonical": "James Madison High School",
+        "aliases": [
+          "madison",
+          "madison high",
+          "james madison"
+        ],
+        "tier": "schooler",
+        "fact": "Madison High School is in Vienna, Virginia."
+      },
+      {
+        "canonical": "George C. Marshall High School",
+        "aliases": [
+          "marshall",
+          "marshall high",
+          "george marshall"
+        ],
+        "tier": "schooler",
+        "fact": "Marshall High School is in Falls Church and opened in the same era as Langley."
+      },
+      {
+        "canonical": "Oakton High School",
+        "aliases": [
+          "oakton"
+        ],
+        "tier": "schooler",
+        "fact": "Oakton High School is a public school in the Oakton area of Fairfax County."
+      },
+      {
+        "canonical": "Westfield High School",
+        "aliases": [
+          "westfield"
+        ],
+        "tier": "schooler",
+        "fact": "Westfield High School serves the Chantilly area."
+      },
+      {
+        "canonical": "Chantilly High School",
+        "aliases": [
+          "chantilly"
+        ],
+        "tier": "schooler",
+        "fact": "Chantilly High School is a large FCPS school in western Fairfax County."
+      },
+      {
+        "canonical": "South Lakes High School",
+        "aliases": [
+          "south lakes",
+          "southlakes"
+        ],
+        "tier": "rare",
+        "fact": "South Lakes High School is in Reston."
+      },
+      {
+        "canonical": "Herndon High School",
+        "aliases": [
+          "herndon"
+        ],
+        "tier": "rare",
+        "fact": "Herndon High School is in the town of Herndon."
+      },
+      {
+        "canonical": "W.T. Woodson High School",
+        "aliases": [
+          "woodson",
+          "wt woodson",
+          "w t woodson"
+        ],
+        "tier": "rare",
+        "fact": "Woodson High School is in Fairfax, Virginia."
+      },
+      {
+        "canonical": "Lake Braddock Secondary School",
+        "aliases": [
+          "lake braddock",
+          "braddock"
+        ],
+        "tier": "rare",
+        "fact": "Lake Braddock is a combined middle and high school in Burke."
+      },
+      {
+        "canonical": "Annandale High School",
+        "aliases": [
+          "annandale"
+        ],
+        "tier": "rare",
+        "fact": "Annandale High School is in the Annandale area of Fairfax County."
+      },
+      {
+        "canonical": "West Springfield High School",
+        "aliases": [
+          "west springfield",
+          "west spring"
+        ],
+        "tier": "rare",
+        "fact": "West Springfield High School is in Springfield, Virginia."
+      },
+      {
+        "canonical": "Mount Vernon High School",
+        "aliases": [
+          "mount vernon",
+          "mt vernon"
+        ],
+        "tier": "deep_cut",
+        "fact": "Mount Vernon High School serves the southeastern part of Fairfax County."
+      },
+      {
+        "canonical": "Mountain View High School",
+        "aliases": [
+          "mountain view",
+          "mountain view alternative"
+        ],
+        "tier": "saxillio",
+        "fact": "Mountain View is one of FCPS's alternative high schools, one of the least-named schools in the county."
+      }
+    ]
+  },
+  {
+    "id": "langley-naming",
+    "category": "Traditions",
+    "prompt": "Name something connected to Langley High School's name or founding.",
+    "sourceNote": "Langley High School history (opened 1965)",
+    "answers": [
+      {
+        "canonical": "McLean",
+        "aliases": [
+          "mclean virginia",
+          "mclean va"
+        ],
+        "tier": "plankton",
+        "fact": "Langley is in McLean, Virginia."
+      },
+      {
+        "canonical": "England",
+        "aliases": [
+          "english",
+          "britain",
+          "uk",
+          "united kingdom",
+          "great britain"
+        ],
+        "tier": "plankton",
+        "fact": "Langley is named after an estate in England."
+      },
+      {
+        "canonical": "1965",
+        "aliases": [
+          "nineteen sixty five",
+          "1965 opening"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley High School opened in 1965."
+      },
+      {
+        "canonical": "Langley Manor",
+        "aliases": [
+          "langley manner",
+          "manor",
+          "the manor"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley was named for Langley Manor, the British estate of Thomas Lee."
+      },
+      {
+        "canonical": "Thomas Lee",
+        "aliases": [
+          "lee",
+          "tom lee",
+          "thomas lee of stratford"
+        ],
+        "tier": "schooler",
+        "fact": "The school's name honors Thomas Lee's British estate, Langley Manor."
+      },
+      {
+        "canonical": "Georgetown Pike",
+        "aliases": [
+          "6520 georgetown pike",
+          "georgetown pike road"
+        ],
+        "tier": "schooler",
+        "fact": "The school's address is 6520 Georgetown Pike."
+      },
+      {
+        "canonical": "Elam K. Hertzler",
+        "aliases": [
+          "hertzler",
+          "elam hertzler",
+          "principal hertzler",
+          "founding principal"
+        ],
+        "tier": "rare",
+        "fact": "Founding principal Elam K. Hertzler opened Langley in September 1965."
+      },
+      {
+        "canonical": "Shropshire",
+        "aliases": [
+          "shropshire england",
+          "shropshire county"
+        ],
+        "tier": "deep_cut",
+        "fact": "Langley Manor was part of the home estate in Shropshire, England."
+      },
+      {
+        "canonical": "Long open meadow",
+        "aliases": [
+          "meadow",
+          "open meadow",
+          "long meadow",
+          "a long open meadow"
+        ],
+        "tier": "saxillio",
+        "fact": "The name Langley is said to mean 'long open meadow.'"
+      }
+    ]
+  },
+  {
+    "id": "student-events",
+    "category": "Clubs",
+    "prompt": "Name a high school event or fundraiser.",
+    "sourceNote": "General school life plus Langley extracurricular records",
+    "answers": [
+      {
+        "canonical": "Homecoming",
+        "aliases": [
+          "homecoming dance",
+          "homecoming game",
+          "homecoming week"
+        ],
+        "tier": "plankton",
+        "fact": "Homecoming is a fall tradition built around a football game and a dance."
+      },
+      {
+        "canonical": "Prom",
+        "aliases": [
+          "junior prom",
+          "senior prom"
+        ],
+        "tier": "plankton",
+        "fact": "Prom is the formal spring dance."
+      },
+      {
+        "canonical": "Pep Rally",
+        "aliases": [
+          "pep assembly",
+          "pep rallies"
+        ],
+        "tier": "too_clever",
+        "fact": "Pep rallies are assemblies that build school spirit before big games."
+      },
+      {
+        "canonical": "Spirit Week",
+        "aliases": [
+          "spirit days",
+          "spirit week dress up"
+        ],
+        "tier": "schooler",
+        "fact": "Spirit week gives each day a dress-up theme."
+      },
+      {
+        "canonical": "Relay For Life",
+        "aliases": [
+          "relay",
+          "relay for life of langley-mclean",
+          "relay for life langley",
+          "american cancer society relay",
+          "acs relay"
+        ],
+        "tier": "rare",
+        "fact": "Langley has hosted the American Cancer Society's Relay For Life of Langley-McLean since 2013, an overnight student-led fundraiser."
+      },
+      {
+        "canonical": "Model UN Conference",
+        "aliases": [
+          "model un",
+          "model united nations",
+          "mun",
+          "mun conference"
+        ],
+        "tier": "deep_cut",
+        "fact": "Langley's Model UN program has been ranked among the top high school teams in the country."
+      },
+      {
+        "canonical": "Bollywood Bash",
+        "aliases": [
+          "bash",
+          "sasa bollywood bash",
+          "sasa charity event"
+        ],
+        "tier": "saxillio",
+        "fact": "In 2014, Langley's South Asian Student Association hosted its first district-wide charity event, Bollywood Bash."
+      }
+    ]
+  },
+  {
+    "id": "near-langley",
+    "category": "Community",
+    "prompt": "Name a road, landmark, or place near Langley High School.",
+    "sourceNote": "Fairfax County geography",
+    "answers": [
+      {
+        "canonical": "Georgetown Pike",
+        "aliases": [
+          "georgetown pike road",
+          "route 193",
+          "va 193",
+          "route 193 georgetown pike"
+        ],
+        "tier": "plankton",
+        "fact": "Langley's address is 6520 Georgetown Pike."
+      },
+      {
+        "canonical": "CIA Headquarters",
+        "aliases": [
+          "cia",
+          "central intelligence agency",
+          "cia headquarters",
+          "the cia"
+        ],
+        "tier": "too_clever",
+        "fact": "The campus is less than a mile west of the CIA headquarters."
+      },
+      {
+        "canonical": "Potomac River",
+        "aliases": [
+          "potomac"
+        ],
+        "tier": "too_clever",
+        "fact": "The Potomac River forms Virginia's border north of McLean and Great Falls."
+      },
+      {
+        "canonical": "Tysons Corner",
+        "aliases": [
+          "tysons",
+          "tyson's corner",
+          "tysons mall"
+        ],
+        "tier": "schooler",
+        "fact": "Tysons is the major shopping and business district just south of McLean."
+      },
+      {
+        "canonical": "Great Falls Park",
+        "aliases": [
+          "great falls",
+          "great falls national park",
+          "great falls virginia"
+        ],
+        "tier": "schooler",
+        "fact": "Langley's attendance area extends into Great Falls."
+      },
+      {
+        "canonical": "Chain Bridge",
+        "aliases": [
+          "chain bridge road",
+          "chain bridge rd"
+        ],
+        "tier": "rare",
+        "fact": "Chain Bridge crosses the Potomac near McLean."
+      },
+      {
+        "canonical": "Cooper Middle School",
+        "aliases": [
+          "cooper",
+          "james fenimore cooper",
+          "cooper ms"
+        ],
+        "tier": "rare",
+        "fact": "Cooper Middle School is the feeder school for Langley."
+      },
+      {
+        "canonical": "Old Dominion Drive",
+        "aliases": [
+          "old dominion",
+          "old dominion dr"
+        ],
+        "tier": "deep_cut",
+        "fact": "Old Dominion Drive is a main road through McLean."
+      },
+      {
+        "canonical": "Dolley Madison Boulevard",
+        "aliases": [
+          "dolley madison",
+          "dolley madison blvd",
+          "route 123",
+          "va 123"
+        ],
+        "tier": "deep_cut",
+        "fact": "Dolley Madison Boulevard (Route 123) runs through McLean."
+      },
+      {
+        "canonical": "Turkey Run Park",
+        "aliases": [
+          "turkey run"
+        ],
+        "tier": "saxillio",
+        "fact": "Turkey Run Park is a national park area along the Potomac, near McLean."
+      }
+    ]
+  },
+  {
+    "id": "potomac-crossings",
+    "category": "Community",
+    "prompt": "Name a bridge that carries traffic across the Potomac River in the D.C. area.",
+    "sourceNote": "Regional geography",
+    "answers": [
+      {
+        "canonical": "Chain Bridge",
+        "aliases": [
+          "chain"
+        ],
+        "tier": "plankton",
+        "fact": "Chain Bridge is the closest Potomac crossing to McLean."
+      },
+      {
+        "canonical": "Key Bridge",
+        "aliases": [
+          "francis scott key bridge",
+          "francis scott key"
+        ],
+        "tier": "too_clever",
+        "fact": "The Francis Scott Key Bridge links Rosslyn and Georgetown."
+      },
+      {
+        "canonical": "Memorial Bridge",
+        "aliases": [
+          "arlington memorial bridge",
+          "arlington memorial"
+        ],
+        "tier": "schooler",
+        "fact": "Arlington Memorial Bridge links the Lincoln Memorial and Arlington National Cemetery."
+      },
+      {
+        "canonical": "American Legion Bridge",
+        "aliases": [
+          "legion bridge",
+          "american legion memorial bridge",
+          "i-495 bridge",
+          "beltway bridge"
+        ],
+        "tier": "schooler",
+        "fact": "The American Legion Bridge carries the Capital Beltway across the Potomac."
+      },
+      {
+        "canonical": "14th Street Bridge",
+        "aliases": [
+          "14th street",
+          "fourteenth street bridge",
+          "14th st bridge",
+          "i-395 bridge"
+        ],
+        "tier": "deep_cut",
+        "fact": "The 14th Street Bridge complex carries I-395 across the Potomac."
+      },
+      {
+        "canonical": "Roosevelt Bridge",
+        "aliases": [
+          "theodore roosevelt bridge",
+          "roosevelt",
+          "teddy roosevelt bridge"
+        ],
+        "tier": "rare",
+        "fact": "The Theodore Roosevelt Bridge carries I-66 across the Potomac."
+      },
+      {
+        "canonical": "Woodrow Wilson Bridge",
+        "aliases": [
+          "wilson bridge",
+          "woodrow wilson memorial bridge"
+        ],
+        "tier": "saxillio",
+        "fact": "The Woodrow Wilson Bridge carries the Beltway across the Potomac south of Alexandria."
+      }
+    ]
+  },
+  {
+    "id": "school-places",
+    "category": "School Life",
+    "prompt": "Name a place inside a typical high school building.",
+    "sourceNote": "General school life",
+    "answers": [
+      {
+        "canonical": "Cafeteria",
+        "aliases": [
+          "lunchroom",
+          "caf",
+          "lunch room"
+        ],
+        "tier": "plankton",
+        "fact": "The cafeteria is the most commonly named school space."
+      },
+      {
+        "canonical": "Gym",
+        "aliases": [
+          "gymnasium",
+          "main gym"
+        ],
+        "tier": "plankton",
+        "fact": "Gyms host both PE and varsity games."
+      },
+      {
+        "canonical": "Library",
+        "aliases": [
+          "media center",
+          "media centre"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley's library is called the Media Center."
+      },
+      {
+        "canonical": "Auditorium",
+        "aliases": [
+          "theater",
+          "theatre",
+          "stage"
+        ],
+        "tier": "schooler",
+        "fact": "Auditoriums host assemblies and the school's performing arts."
+      },
+      {
+        "canonical": "Main Office",
+        "aliases": [
+          "office",
+          "front office",
+          "administration"
+        ],
+        "tier": "schooler",
+        "fact": "The main office handles attendance and passes."
+      },
+      {
+        "canonical": "Guidance Office",
+        "aliases": [
+          "counseling",
+          "counselor",
+          "counseling office",
+          "student services"
+        ],
+        "tier": "schooler",
+        "fact": "Counselors help with schedules and college planning."
+      },
+      {
+        "canonical": "Band Room",
+        "aliases": [
+          "band",
+          "music room"
+        ],
+        "tier": "rare",
+        "fact": "Band rooms are home to bands and ensembles."
+      },
+      {
+        "canonical": "Darkroom",
+        "aliases": [
+          "photo lab",
+          "photography lab"
+        ],
+        "tier": "deep_cut",
+        "fact": "Darkrooms are used for film photography classes."
+      },
+      {
+        "canonical": "Planetarium",
+        "aliases": [
+          "school planetarium"
+        ],
+        "tier": "saxillio",
+        "fact": "Few high schools have a planetarium."
+      }
+    ]
+  },
+  {
+    "id": "band-instruments",
+    "category": "Courses",
+    "prompt": "Name an instrument played in a school band or orchestra.",
+    "sourceNote": "Standard concert band and orchestra instrumentation",
+    "answers": [
+      {
+        "canonical": "Trumpet",
+        "aliases": [
+          "trumpets"
+        ],
+        "tier": "plankton",
+        "fact": "The trumpet is a brass instrument found in nearly every school band."
+      },
+      {
+        "canonical": "Violin",
+        "aliases": [
+          "violins",
+          "fiddle"
+        ],
+        "tier": "plankton",
+        "fact": "The violin leads the string section of an orchestra."
+      },
+      {
+        "canonical": "Flute",
+        "aliases": [
+          "flutes"
+        ],
+        "tier": "too_clever",
+        "fact": "The flute is a woodwind instrument."
+      },
+      {
+        "canonical": "Clarinet",
+        "aliases": [
+          "clarinets"
+        ],
+        "tier": "too_clever",
+        "fact": "The clarinet is a staple of concert band."
+      },
+      {
+        "canonical": "Trombone",
+        "aliases": [
+          "trombones"
+        ],
+        "tier": "schooler",
+        "fact": "The trombone is played with a slide."
+      },
+      {
+        "canonical": "Cello",
+        "aliases": [
+          "violoncello",
+          "cellos"
+        ],
+        "tier": "schooler",
+        "fact": "The cello is the large string instrument played between the knees."
+      },
+      {
+        "canonical": "Tuba",
+        "aliases": [
+          "tubas"
+        ],
+        "tier": "schooler",
+        "fact": "The tuba is the lowest-pitched brass instrument in the band."
+      },
+      {
+        "canonical": "Oboe",
+        "aliases": [
+          "oboes"
+        ],
+        "tier": "rare",
+        "fact": "The oboe is a double-reed woodwind."
+      },
+      {
+        "canonical": "French Horn",
+        "aliases": [
+          "horn",
+          "french horns"
+        ],
+        "tier": "rare",
+        "fact": "French horns sit in the brass section."
+      },
+      {
+        "canonical": "Bassoon",
+        "aliases": [
+          "bassoons"
+        ],
+        "tier": "deep_cut",
+        "fact": "The bassoon is a low double-reed woodwind."
+      },
+      {
+        "canonical": "Piccolo",
+        "aliases": [
+          "piccolos"
+        ],
+        "tier": "deep_cut",
+        "fact": "The piccolo is the highest woodwind, a half-size flute."
+      },
+      {
+        "canonical": "Contrabassoon",
+        "aliases": [
+          "contra bassoon",
+          "double bassoon",
+          "contrabass bassoon"
+        ],
+        "tier": "saxillio",
+        "fact": "The contrabassoon plays an octave below the bassoon and is rare in high school bands."
+      }
+    ]
+  },
+  {
+    "id": "football-positions",
+    "category": "Athletics",
+    "prompt": "Name a football position.",
+    "sourceNote": "Standard football positions",
+    "answers": [
+      {
+        "canonical": "Quarterback",
+        "aliases": [
+          "qb"
+        ],
+        "tier": "plankton",
+        "fact": "The quarterback leads the offense."
+      },
+      {
+        "canonical": "Running Back",
+        "aliases": [
+          "rb",
+          "halfback",
+          "tailback"
+        ],
+        "tier": "too_clever",
+        "fact": "The running back carries the ball on handoffs."
+      },
+      {
+        "canonical": "Wide Receiver",
+        "aliases": [
+          "wr",
+          "receiver",
+          "wideout"
+        ],
+        "tier": "too_clever",
+        "fact": "Wide receivers catch passes downfield."
+      },
+      {
+        "canonical": "Linebacker",
+        "aliases": [
+          "lb"
+        ],
+        "tier": "schooler",
+        "fact": "Linebackers play behind the defensive line."
+      },
+      {
+        "canonical": "Kicker",
+        "aliases": [
+          "k",
+          "placekicker",
+          "place kicker"
+        ],
+        "tier": "schooler",
+        "fact": "The kicker handles field goals and extra points."
+      },
+      {
+        "canonical": "Tight End",
+        "aliases": [
+          "te"
+        ],
+        "tier": "schooler",
+        "fact": "Tight ends both block and catch."
+      },
+      {
+        "canonical": "Cornerback",
+        "aliases": [
+          "cb",
+          "corner"
+        ],
+        "tier": "rare",
+        "fact": "Cornerbacks cover wide receivers."
+      },
+      {
+        "canonical": "Punter",
+        "aliases": [
+          "p"
+        ],
+        "tier": "rare",
+        "fact": "The punter kicks the ball away on fourth down."
+      },
+      {
+        "canonical": "Safety",
+        "aliases": [
+          "free safety",
+          "strong safety",
+          "fs",
+          "ss"
+        ],
+        "tier": "rare",
+        "fact": "Safeties are the last line of defense."
+      },
+      {
+        "canonical": "Long Snapper",
+        "aliases": [
+          "snapper",
+          "ls"
+        ],
+        "tier": "deep_cut",
+        "fact": "The long snapper delivers the ball on punts and kicks."
+      },
+      {
+        "canonical": "Nose Tackle",
+        "aliases": [
+          "nose guard",
+          "nt"
+        ],
+        "tier": "deep_cut",
+        "fact": "The nose tackle lines up directly over the center."
+      },
+      {
+        "canonical": "Holder",
+        "aliases": [
+          "placeholder",
+          "place holder"
+        ],
+        "tier": "saxillio",
+        "fact": "The holder catches the snap and sets the ball for the kicker."
+      }
+    ]
+  },
+  {
+    "id": "vhsl-sports",
+    "category": "Athletics",
+    "prompt": "Name a sport sanctioned by the Virginia High School League.",
+    "sourceNote": "Virginia High School League (VHSL)",
+    "answers": [
+      {
+        "canonical": "Football",
+        "aliases": [
+          "varsity football"
+        ],
+        "tier": "plankton",
+        "fact": "Football is the best-known VHSL sport."
+      },
+      {
+        "canonical": "Basketball",
+        "aliases": [
+          "boys basketball",
+          "girls basketball"
+        ],
+        "tier": "plankton",
+        "fact": "VHSL basketball runs in the winter."
+      },
+      {
+        "canonical": "Soccer",
+        "aliases": [
+          "boys soccer",
+          "girls soccer"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley boys soccer won state titles in 2015, 2017, and 2022."
+      },
+      {
+        "canonical": "Baseball",
+        "aliases": [
+          "boys baseball"
+        ],
+        "tier": "too_clever",
+        "fact": "VHSL baseball plays in the spring."
+      },
+      {
+        "canonical": "Swimming",
+        "aliases": [
+          "swim",
+          "swim and dive",
+          "swimming and diving"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley boys swim and dive earned the program's first state title in 2017–18."
+      },
+      {
+        "canonical": "Track and Field",
+        "aliases": [
+          "track",
+          "outdoor track",
+          "track & field"
+        ],
+        "tier": "schooler",
+        "fact": "VHSL outdoor track runs in the spring."
+      },
+      {
+        "canonical": "Wrestling",
+        "aliases": [
+          "wrestle"
+        ],
+        "tier": "schooler",
+        "fact": "Wrestling is a winter VHSL sport."
+      },
+      {
+        "canonical": "Lacrosse",
+        "aliases": [
+          "boys lacrosse",
+          "girls lacrosse",
+          "lax"
+        ],
+        "tier": "schooler",
+        "fact": "Lacrosse is a spring sport in the VHSL."
+      },
+      {
+        "canonical": "Field Hockey",
+        "aliases": [
+          "fh"
+        ],
+        "tier": "rare",
+        "fact": "Field hockey is a fall sport."
+      },
+      {
+        "canonical": "Gymnastics",
+        "aliases": [
+          "gym"
+        ],
+        "tier": "rare",
+        "fact": "Gymnastics is a winter VHSL sport."
+      },
+      {
+        "canonical": "Golf",
+        "aliases": [
+          "boys golf",
+          "girls golf"
+        ],
+        "tier": "rare",
+        "fact": "Golf is a VHSL sport."
+      },
+      {
+        "canonical": "Cheer",
+        "aliases": [
+          "cheerleading",
+          "competition cheer",
+          "cheerleading competition"
+        ],
+        "tier": "saxillio",
+        "fact": "The VHSL held its first competition cheer state championship in 1997."
+      },
+      {
+        "canonical": "Volleyball",
+        "aliases": [
+          "girls volleyball"
+        ],
+        "tier": "too_clever",
+        "fact": "Volleyball is a fall VHSL sport."
+      },
+      {
+        "canonical": "Cross Country",
+        "aliases": [
+          "xc",
+          "cross-country"
+        ],
+        "tier": "schooler",
+        "fact": "Cross country is a fall VHSL sport."
+      }
+    ]
+  },
+  {
+    "id": "vhsl-title-years",
+    "category": "Athletics",
+    "prompt": "Name a year Langley won a VHSL state championship in any sport.",
+    "sourceNote": "Langley championship list (Wikipedia) and langleyhs.fcps.edu",
+    "answers": [
+      {
+        "canonical": "2025",
+        "aliases": [
+          "in 2025",
+          "2025 state title"
+        ],
+        "tier": "too_clever",
+        "fact": "In 2025, Langley won VHSL state championships in baseball."
+      },
+      {
+        "canonical": "2024",
+        "aliases": [
+          "in 2024",
+          "2024 state title"
+        ],
+        "tier": "plankton",
+        "fact": "In 2024, Langley won VHSL state championships in girls tennis, boys golf and boys tennis."
+      },
+      {
+        "canonical": "2023",
+        "aliases": [
+          "in 2023",
+          "2023 state title"
+        ],
+        "tier": "too_clever",
+        "fact": "In 2023, Langley won VHSL state championships in girls tennis and boys tennis."
+      },
+      {
+        "canonical": "2022",
+        "aliases": [
+          "in 2022",
+          "2022 state title"
+        ],
+        "tier": "plankton",
+        "fact": "In 2022, Langley won VHSL state championships in girls tennis, boys golf and boys soccer."
+      },
+      {
+        "canonical": "2021",
+        "aliases": [
+          "in 2021",
+          "2021 state title"
+        ],
+        "tier": "too_clever",
+        "fact": "In 2021, Langley won VHSL state championships in boys golf and girls lacrosse."
+      },
+      {
+        "canonical": "2020",
+        "aliases": [
+          "in 2020",
+          "2020 state title"
+        ],
+        "tier": "schooler",
+        "fact": "In 2020, Langley won VHSL state championships in boys golf."
+      },
+      {
+        "canonical": "2019",
+        "aliases": [
+          "in 2019",
+          "2019 state title"
+        ],
+        "tier": "plankton",
+        "fact": "In 2019, Langley won VHSL state championships in boys golf, girls lacrosse and field hockey."
+      },
+      {
+        "canonical": "2018",
+        "aliases": [
+          "in 2018",
+          "2018 state title"
+        ],
+        "tier": "too_clever",
+        "fact": "In 2018, Langley won VHSL state championships in boys golf and boys swim and dive."
+      },
+      {
+        "canonical": "2017",
+        "aliases": [
+          "in 2017",
+          "2017 state title"
+        ],
+        "tier": "plankton",
+        "fact": "In 2017, Langley won VHSL state championships in girls volleyball, boys golf and boys soccer."
+      },
+      {
+        "canonical": "2016",
+        "aliases": [
+          "in 2016",
+          "2016 state title"
+        ],
+        "tier": "schooler",
+        "fact": "In 2016, Langley won VHSL state championships in boys golf and Scholastic Bowl."
+      },
+      {
+        "canonical": "2015",
+        "aliases": [
+          "in 2015",
+          "2015 state title"
+        ],
+        "tier": "too_clever",
+        "fact": "In 2015, Langley won VHSL state championships in girls swim and dive, Scholastic Bowl and boys soccer."
+      },
+      {
+        "canonical": "2014",
+        "aliases": [
+          "in 2014",
+          "2014 state title"
+        ],
+        "tier": "schooler",
+        "fact": "In 2014, Langley won VHSL state championships in Scholastic Bowl."
+      },
+      {
+        "canonical": "2013",
+        "aliases": [
+          "in 2013",
+          "2013 state title"
+        ],
+        "tier": "schooler",
+        "fact": "In 2013, Langley won VHSL state championships in girls volleyball."
+      },
+      {
+        "canonical": "2012",
+        "aliases": [
+          "in 2012",
+          "2012 state title"
+        ],
+        "tier": "schooler",
+        "fact": "In 2012, Langley won VHSL state championships in boys lacrosse and girls tennis."
+      },
+      {
+        "canonical": "2011",
+        "aliases": [
+          "in 2011",
+          "2011 state title"
+        ],
+        "tier": "too_clever",
+        "fact": "In 2011, Langley won VHSL state championships in boys lacrosse, girls swim and dive and boys golf."
+      },
+      {
+        "canonical": "2010",
+        "aliases": [
+          "in 2010",
+          "2010 state title"
+        ],
+        "tier": "schooler",
+        "fact": "In 2010, Langley won VHSL state championships in boys lacrosse."
+      },
+      {
+        "canonical": "2009",
+        "aliases": [
+          "in 2009",
+          "2009 state title"
+        ],
+        "tier": "schooler",
+        "fact": "In 2009, Langley won VHSL state championships in boys lacrosse."
+      },
+      {
+        "canonical": "2004",
+        "aliases": [
+          "in 2004",
+          "2004 state title"
+        ],
+        "tier": "deep_cut",
+        "fact": "In 2004, Langley won VHSL state championships in girls gymnastics."
+      },
+      {
+        "canonical": "2001",
+        "aliases": [
+          "in 2001",
+          "2001 state title"
+        ],
+        "tier": "rare",
+        "fact": "In 2001, Langley won VHSL state championships in girls swim and dive and boys golf."
+      },
+      {
+        "canonical": "2000",
+        "aliases": [
+          "in 2000",
+          "2000 state title"
+        ],
+        "tier": "deep_cut",
+        "fact": "In 2000, Langley won VHSL state championships in girls swim and dive."
+      },
+      {
+        "canonical": "1999",
+        "aliases": [
+          "in 1999",
+          "1999 state title"
+        ],
+        "tier": "deep_cut",
+        "fact": "In 1999, Langley won VHSL state championships in girls swim and dive."
+      },
+      {
+        "canonical": "1998",
+        "aliases": [
+          "in 1998",
+          "1998 state title"
+        ],
+        "tier": "deep_cut",
+        "fact": "In 1998, Langley won VHSL state championships in girls swim and dive."
+      },
+      {
+        "canonical": "1994",
+        "aliases": [
+          "in 1994",
+          "1994 state title"
+        ],
+        "tier": "deep_cut",
+        "fact": "In 1994, Langley won VHSL state championships in boys tennis."
+      },
+      {
+        "canonical": "1992",
+        "aliases": [
+          "in 1992",
+          "1992 state title"
+        ],
+        "tier": "rare",
+        "fact": "In 1992, Langley won VHSL state championships in girls tennis, boys tennis and softball."
+      },
+      {
+        "canonical": "1991",
+        "aliases": [
+          "in 1991",
+          "1991 state title"
+        ],
+        "tier": "rare",
+        "fact": "In 1991, Langley won VHSL state championships in girls tennis and boys tennis."
+      },
+      {
+        "canonical": "1988",
+        "aliases": [
+          "in 1988",
+          "1988 state title"
+        ],
+        "tier": "rare",
+        "fact": "In 1988, Langley won VHSL state championships in girls tennis and boys tennis."
+      },
+      {
+        "canonical": "1987",
+        "aliases": [
+          "in 1987",
+          "1987 state title"
+        ],
+        "tier": "rare",
+        "fact": "In 1987, Langley won VHSL state championships in girls tennis and boys tennis."
+      },
+      {
+        "canonical": "1986",
+        "aliases": [
+          "in 1986",
+          "1986 state title"
+        ],
+        "tier": "rare",
+        "fact": "In 1986, Langley won VHSL state championships in girls tennis and boys tennis."
+      },
+      {
+        "canonical": "1984",
+        "aliases": [
+          "in 1984",
+          "1984 state title"
+        ],
+        "tier": "deep_cut",
+        "fact": "In 1984, Langley won VHSL state championships in boys golf and girls cross country."
+      },
+      {
+        "canonical": "1983",
+        "aliases": [
+          "in 1983",
+          "1983 state title"
+        ],
+        "tier": "deep_cut",
+        "fact": "In 1983, Langley won VHSL state championships in boys golf and girls cross country."
+      },
+      {
+        "canonical": "1980",
+        "aliases": [
+          "in 1980",
+          "1980 state title"
+        ],
+        "tier": "saxillio",
+        "fact": "In 1980, Langley won VHSL state championships in girls tennis."
+      },
+      {
+        "canonical": "1979",
+        "aliases": [
+          "in 1979",
+          "1979 state title"
+        ],
+        "tier": "saxillio",
+        "fact": "In 1979, Langley won VHSL state championships in girls tennis and boys cross country."
+      }
+    ]
+  },
+  {
+    "id": "vhsl-multi-champs",
+    "category": "Athletics",
+    "prompt": "Name a Langley team with more than one VHSL state title.",
+    "sourceNote": "Langley championship list (Wikipedia)",
+    "answers": [
+      {
+        "canonical": "Boys Golf",
+        "aliases": [
+          "golf",
+          "boys golf team",
+          "men's golf"
+        ],
+        "tier": "plankton",
+        "fact": "Boys golf has won a dozen state titles, including 2016 through 2022."
+      },
+      {
+        "canonical": "Girls Tennis",
+        "aliases": [
+          "girls tennis team",
+          "women's tennis"
+        ],
+        "tier": "plankton",
+        "fact": "Girls tennis won titles from 1979 through 2024, including three in a row from 2022."
+      },
+      {
+        "canonical": "Boys Tennis",
+        "aliases": [
+          "boys tennis team",
+          "men's tennis"
+        ],
+        "tier": "too_clever",
+        "fact": "Boys tennis won state titles in 1986, 1987, 1988, 1991, 1992, 1994, 2023 and 2024."
+      },
+      {
+        "canonical": "Girls Swim and Dive",
+        "aliases": [
+          "girls swim",
+          "girls swimming",
+          "girls swim & dive",
+          "girls swimming and diving"
+        ],
+        "tier": "schooler",
+        "fact": "Girls swim and dive won in 1998 through 2001, then again in 2011 and 2015."
+      },
+      {
+        "canonical": "Boys Lacrosse",
+        "aliases": [
+          "lacrosse",
+          "boys lax",
+          "men's lacrosse"
+        ],
+        "tier": "schooler",
+        "fact": "Boys lacrosse won state titles from 2009 to 2012."
+      },
+      {
+        "canonical": "Girls Volleyball",
+        "aliases": [
+          "volleyball",
+          "girls vball"
+        ],
+        "tier": "schooler",
+        "fact": "Girls volleyball has won four state titles since 2013, according to the school website."
+      },
+      {
+        "canonical": "Boys Soccer",
+        "aliases": [
+          "soccer",
+          "boys soccer team",
+          "men's soccer"
+        ],
+        "tier": "schooler",
+        "fact": "Boys soccer won state titles in 2015, 2017 and 2022."
+      },
+      {
+        "canonical": "Scholastic Bowl",
+        "aliases": [
+          "quiz bowl",
+          "scholastic bowl team"
+        ],
+        "tier": "rare",
+        "fact": "The Scholastic Bowl team won VHSL state titles in 2014, 2015 and 2016."
+      },
+      {
+        "canonical": "Girls Lacrosse",
+        "aliases": [
+          "girls lax",
+          "women's lacrosse"
+        ],
+        "tier": "deep_cut",
+        "fact": "Girls lacrosse won state titles in 2019 and 2021."
+      },
+      {
+        "canonical": "Girls Cross Country",
+        "aliases": [
+          "girls cross-country",
+          "girls xc",
+          "women's cross country"
+        ],
+        "tier": "saxillio",
+        "fact": "Girls cross country won state titles in 1983 and 1984."
+      }
+    ]
+  },
+  {
+    "id": "titles-since-2020",
+    "category": "Athletics",
+    "prompt": "Name a Langley team that has won a state title since 2020.",
+    "sourceNote": "Langley championship list (Wikipedia) and langleyhs.fcps.edu",
+    "answers": [
+      {
+        "canonical": "Boys Golf",
+        "aliases": [
+          "golf"
+        ],
+        "tier": "plankton",
+        "fact": "Boys golf won state titles in 2020, 2021, 2022 and 2024."
+      },
+      {
+        "canonical": "Girls Tennis",
+        "aliases": [
+          "girls tennis"
+        ],
+        "tier": "too_clever",
+        "fact": "Girls tennis won state titles in 2022, 2023 and 2024."
+      },
+      {
+        "canonical": "Boys Tennis",
+        "aliases": [
+          "tennis",
+          "boys tennis team"
+        ],
+        "tier": "schooler",
+        "fact": "Boys tennis won state titles in 2023 and 2024."
+      },
+      {
+        "canonical": "Girls Volleyball",
+        "aliases": [
+          "volleyball"
+        ],
+        "tier": "schooler",
+        "fact": "Girls volleyball won back-to-back state titles, according to the school website."
+      },
+      {
+        "canonical": "Boys Soccer",
+        "aliases": [
+          "soccer"
+        ],
+        "tier": "rare",
+        "fact": "Boys soccer won its third state title in 2022."
+      },
+      {
+        "canonical": "Girls Lacrosse",
+        "aliases": [
+          "girls lax"
+        ],
+        "tier": "rare",
+        "fact": "Girls lacrosse won the state title in 2021."
+      },
+      {
+        "canonical": "Baseball",
+        "aliases": [
+          "boys baseball",
+          "varsity baseball"
+        ],
+        "tier": "deep_cut",
+        "fact": "Baseball won a state title in 2025."
+      },
+      {
+        "canonical": "Ice Hockey",
+        "aliases": [
+          "hockey",
+          "varsity ice hockey",
+          "langley hockey"
+        ],
+        "tier": "saxillio",
+        "fact": "Varsity ice hockey has won NVSHL Virginia state titles, including 2022, 2023, 2024 and 2025."
+      }
+    ]
+  },
+  {
+    "id": "langley-key-years",
+    "category": "Traditions",
+    "prompt": "Name a year that matters in Langley High School history.",
+    "sourceNote": "Langley High School history; Wikipedia; langleyhs.fcps.edu",
+    "answers": [
+      {
+        "canonical": "1965",
+        "aliases": [
+          "nineteen sixty-five"
+        ],
+        "tier": "plankton",
+        "fact": "Langley opened in 1965 and Elam K. Hertzler was its first principal."
+      },
+      {
+        "canonical": "2008",
+        "aliases": [
+          "two thousand eight"
+        ],
+        "tier": "too_clever",
+        "fact": "Matt Ragone became principal in 2008 when Bill Clendaniel retired."
+      },
+      {
+        "canonical": "2015",
+        "aliases": [],
+        "tier": "schooler",
+        "fact": "Langley boys soccer won its first state title in 2015."
+      },
+      {
+        "canonical": "2018",
+        "aliases": [],
+        "tier": "schooler",
+        "fact": "The boys swim and dive team won the program's first state title in 2017–18, and Kimberly Greer became principal in 2018."
+      },
+      {
+        "canonical": "2013",
+        "aliases": [],
+        "tier": "schooler",
+        "fact": "Relay For Life of Langley-McLean started at Langley in 2013."
+      },
+      {
+        "canonical": "2024",
+        "aliases": [],
+        "tier": "rare",
+        "fact": "Lawrence Stroud became principal in November 2024."
+      },
+      {
+        "canonical": "1993",
+        "aliases": [],
+        "tier": "deep_cut",
+        "fact": "The football team won the Northern Region and played in the state finals in 1993."
+      },
+      {
+        "canonical": "1977",
+        "aliases": [],
+        "tier": "deep_cut",
+        "fact": "Rain moved the annual Congressional Baseball Game to Langley's field in 1977."
+      },
+      {
+        "canonical": "2014",
+        "aliases": [],
+        "tier": "saxillio",
+        "fact": "In 2014, Langley's SASA hosted its first district-wide event, Bollywood Bash, and the school won its first VHSL Liberty Conference one-act title."
+      }
+    ]
+  },
+  {
+    "id": "principal-start-years",
+    "category": "Teachers",
+    "prompt": "Name a year a new principal started at Langley.",
+    "sourceNote": "Langley High School principal history",
+    "answers": [
+      {
+        "canonical": "2024",
+        "aliases": [
+          "november 2024"
+        ],
+        "tier": "plankton",
+        "fact": "Lawrence Stroud started at Langley on November 18, 2024."
+      },
+      {
+        "canonical": "2018",
+        "aliases": [],
+        "tier": "too_clever",
+        "fact": "Kimberly Greer became principal in 2018."
+      },
+      {
+        "canonical": "2015",
+        "aliases": [],
+        "tier": "schooler",
+        "fact": "Fred Amico became principal in 2015."
+      },
+      {
+        "canonical": "2008",
+        "aliases": [],
+        "tier": "schooler",
+        "fact": "Matt Ragone became principal in 2008, after Bill Clendaniel retired."
+      },
+      {
+        "canonical": "1971",
+        "aliases": [],
+        "tier": "deep_cut",
+        "fact": "Thomas Cabelus became principal in 1971."
+      },
+      {
+        "canonical": "1965",
+        "aliases": [],
+        "tier": "saxillio",
+        "fact": "Elam K. Hertzler opened Langley as its founding principal in September 1965."
+      }
+    ]
+  },
+  {
+    "id": "admin-team",
+    "category": "Teachers",
+    "prompt": "Name a Langley administrator named in recent school communications.",
+    "sourceNote": "langleyhs.fcps.edu and FCPS announcements",
+    "answers": [
+      {
+        "canonical": "Lawrence Stroud",
+        "aliases": [
+          "stroud",
+          "larry stroud",
+          "principal stroud",
+          "mr stroud"
+        ],
+        "tier": "plankton",
+        "fact": "Principal Stroud joined Langley on November 18, 2024 and is a US Army veteran."
+      },
+      {
+        "canonical": "Jim Robertson",
+        "aliases": [
+          "robertson",
+          "mr robertson",
+          "james robertson"
+        ],
+        "tier": "schooler",
+        "fact": "Jim Robertson is an assistant principal who supervises CTE and English special projects."
+      },
+      {
+        "canonical": "Geoff Noto",
+        "aliases": [
+          "noto",
+          "mr noto",
+          "geoffrey noto"
+        ],
+        "tier": "schooler",
+        "fact": "Geoff Noto is Langley's Director of Student Activities and a 2024 FCPS Outstanding School-Based Leader."
+      },
+      {
+        "canonical": "Wayne Biernesser",
+        "aliases": [
+          "biernesser",
+          "mr biernesser"
+        ],
+        "tier": "rare",
+        "fact": "Wayne Biernesser is an assistant principal who supervises Health and PE."
+      },
+      {
+        "canonical": "Lisa Taweel",
+        "aliases": [
+          "taweel",
+          "ms taweel"
+        ],
+        "tier": "deep_cut",
+        "fact": "Lisa Taweel joined Langley's administrative team from South Lakes High School in 2025."
+      },
+      {
+        "canonical": "Dr. Richard Deivert",
+        "aliases": [
+          "deivert",
+          "rich deivert",
+          "richard deivert",
+          "dr deivert"
+        ],
+        "tier": "saxillio",
+        "fact": "Dr. Richard Deivert joined Langley in 2021 and moved to Oakton High School for 2025–26."
+      }
+    ]
+  },
+  {
+    "id": "admin-roles",
+    "category": "Teachers",
+    "prompt": "Name a role on a high school's administrative or student services team.",
+    "sourceNote": "FCPS high school staffing and langleyhs.fcps.edu",
+    "answers": [
+      {
+        "canonical": "Principal",
+        "aliases": [
+          "head of school"
+        ],
+        "tier": "plankton",
+        "fact": "The principal leads the school."
+      },
+      {
+        "canonical": "Assistant Principal",
+        "aliases": [
+          "ap",
+          "vice principal",
+          "asst principal"
+        ],
+        "tier": "plankton",
+        "fact": "Assistant principals each oversee departments and a part of the alphabet of students."
+      },
+      {
+        "canonical": "School Counselor",
+        "aliases": [
+          "counselor",
+          "guidance counselor"
+        ],
+        "tier": "too_clever",
+        "fact": "Counselors help with schedules, college planning and support."
+      },
+      {
+        "canonical": "Director of Student Activities",
+        "aliases": [
+          "student activities director",
+          "activities director",
+          "athletic director",
+          "ad"
+        ],
+        "tier": "schooler",
+        "fact": "Langley's Director of Student Activities oversees athletics and clubs."
+      },
+      {
+        "canonical": "Director of Student Services",
+        "aliases": [
+          "student services director"
+        ],
+        "tier": "rare",
+        "fact": "The Director of Student Services leads counseling and academic advising."
+      },
+      {
+        "canonical": "Assessment Coordinator",
+        "aliases": [
+          "testing coordinator",
+          "assessment testing coordinator"
+        ],
+        "tier": "deep_cut",
+        "fact": "Langley has an assessment coordinator who runs testing such as SAT School Day."
+      },
+      {
+        "canonical": "Family Liaison",
+        "aliases": [
+          "parent liaison",
+          "family liaison"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley's Student Services includes a family liaison."
+      }
+    ]
+  },
+  {
+    "id": "academic-departments",
+    "category": "Courses",
+    "prompt": "Name an academic department at Langley.",
+    "sourceNote": "langleyhs.fcps.edu/academics/departments",
+    "answers": [
+      {
+        "canonical": "English",
+        "aliases": [
+          "english department"
+        ],
+        "tier": "plankton",
+        "fact": "English is one of Langley's core departments."
+      },
+      {
+        "canonical": "Mathematics",
+        "aliases": [
+          "math",
+          "math department"
+        ],
+        "tier": "plankton",
+        "fact": "Langley offers Multivariable Calculus and Linear Algebra."
+      },
+      {
+        "canonical": "Science",
+        "aliases": [
+          "science department"
+        ],
+        "tier": "too_clever",
+        "fact": "Science includes the AP sciences and the Science Olympiad team."
+      },
+      {
+        "canonical": "Social Studies",
+        "aliases": [
+          "history",
+          "social studies department"
+        ],
+        "tier": "too_clever",
+        "fact": "Social Studies includes AP World History and AP Government."
+      },
+      {
+        "canonical": "World Languages",
+        "aliases": [
+          "foreign language",
+          "languages",
+          "world languages department"
+        ],
+        "tier": "schooler",
+        "fact": "Langley is one of two FCPS high schools that offer Russian."
+      },
+      {
+        "canonical": "Health and Physical Education",
+        "aliases": [
+          "pe",
+          "phys ed",
+          "health and pe",
+          "physical education",
+          "health & pe"
+        ],
+        "tier": "schooler",
+        "fact": "Health and PE is supervised by an assistant principal."
+      },
+      {
+        "canonical": "Fine Arts",
+        "aliases": [
+          "art",
+          "fine arts department"
+        ],
+        "tier": "schooler",
+        "fact": "Fine Arts covers visual art classes."
+      },
+      {
+        "canonical": "Performing Arts",
+        "aliases": [
+          "band",
+          "orchestra",
+          "chorus",
+          "theatre"
+        ],
+        "tier": "rare",
+        "fact": "Performing Arts covers band, chorus, drama and orchestra."
+      },
+      {
+        "canonical": "Career and Technical Education",
+        "aliases": [
+          "cte",
+          "career and technical",
+          "career & technical education"
+        ],
+        "tier": "rare",
+        "fact": "CTE includes business and information technology."
+      },
+      {
+        "canonical": "Special Education",
+        "aliases": [
+          "special ed",
+          "sped"
+        ],
+        "tier": "deep_cut",
+        "fact": "Special Education supports students with IEPs."
+      },
+      {
+        "canonical": "Multilingual Learners",
+        "aliases": [
+          "ml",
+          "esol",
+          "english language learners"
+        ],
+        "tier": "saxillio",
+        "fact": "The ML department supports multilingual learners."
+      }
+    ]
+  },
+  {
+    "id": "student-services",
+    "category": "Traditions",
+    "prompt": "Name a Student Services resource at Langley.",
+    "sourceNote": "langleyhs.fcps.edu/student-services",
+    "answers": [
+      {
+        "canonical": "College and Career Center",
+        "aliases": [
+          "ccc",
+          "career center",
+          "college center"
+        ],
+        "tier": "plankton",
+        "fact": "The College and Career Center helps with college and career planning."
+      },
+      {
+        "canonical": "Health Room",
+        "aliases": [
+          "clinic",
+          "nurse",
+          "health clinic"
+        ],
+        "tier": "too_clever",
+        "fact": "The Health Room is Langley's clinic."
+      },
+      {
+        "canonical": "Course Selection",
+        "aliases": [
+          "scheduling",
+          "schedule changes",
+          "course registration"
+        ],
+        "tier": "too_clever",
+        "fact": "Course Selection covers AP, dual enrollment and online courses."
+      },
+      {
+        "canonical": "Student Testing",
+        "aliases": [
+          "testing",
+          "ap exams",
+          "sat school day",
+          "psat"
+        ],
+        "tier": "schooler",
+        "fact": "Student Testing covers AP exams and PSAT/SAT School Day."
+      },
+      {
+        "canonical": "Service Learning",
+        "aliases": [
+          "service hours",
+          "community service",
+          "service learning hours"
+        ],
+        "tier": "schooler",
+        "fact": "Service learning is part of student life and Student Services."
+      },
+      {
+        "canonical": "Social Emotional Wellness",
+        "aliases": [
+          "mental wellness",
+          "mental health",
+          "sel",
+          "social emotional learning"
+        ],
+        "tier": "rare",
+        "fact": "Langley lists social emotional wellness resources for students."
+      },
+      {
+        "canonical": "Transcript Request",
+        "aliases": [
+          "transcripts",
+          "transcript",
+          "documentation request"
+        ],
+        "tier": "deep_cut",
+        "fact": "Students can request transcripts through the school."
+      },
+      {
+        "canonical": "Family Liaison",
+        "aliases": [
+          "liaison",
+          "parent liaison"
+        ],
+        "tier": "saxillio",
+        "fact": "The family liaison connects families to school and community resources."
+      }
+    ]
+  },
+  {
+    "id": "student-systems",
+    "category": "School Life",
+    "prompt": "Name a website or tool Langley students use.",
+    "sourceNote": "langleyhs.fcps.edu",
+    "answers": [
+      {
+        "canonical": "Schoology",
+        "aliases": [
+          "lms",
+          "schoology lms"
+        ],
+        "tier": "plankton",
+        "fact": "Schoology is the FCPS learning management system."
+      },
+      {
+        "canonical": "Google Workspace",
+        "aliases": [
+          "google classroom",
+          "google docs",
+          "gmail",
+          "google drive",
+          "google"
+        ],
+        "tier": "plankton",
+        "fact": "Students use Google Workspace for documents and email."
+      },
+      {
+        "canonical": "Student Information System",
+        "aliases": [
+          "sis",
+          "student information system sis",
+          "parentvue",
+          "studentvue"
+        ],
+        "tier": "too_clever",
+        "fact": "SIS shows grades and attendance."
+      },
+      {
+        "canonical": "MySchoolBucks",
+        "aliases": [
+          "my school bucks",
+          "school bucks"
+        ],
+        "tier": "schooler",
+        "fact": "MySchoolBucks is used for school meal payments."
+      },
+      {
+        "canonical": "FCPSOn",
+        "aliases": [
+          "fcps on",
+          "fcpson laptop"
+        ],
+        "tier": "schooler",
+        "fact": "FCPSOn is FCPS's one-to-one device program."
+      },
+      {
+        "canonical": "MealViewer",
+        "aliases": [
+          "meal viewer",
+          "school menu"
+        ],
+        "tier": "rare",
+        "fact": "MealViewer lists the school's menus."
+      },
+      {
+        "canonical": "Library",
+        "aliases": [
+          "media center",
+          "library website"
+        ],
+        "tier": "deep_cut",
+        "fact": "The library is linked from Langley's site."
+      },
+      {
+        "canonical": "Langley Instagram",
+        "aliases": [
+          "langleyfcps",
+          "instagram",
+          "@langleyfcps"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley posts on Instagram as @langleyfcps."
+      },
+      {
+        "canonical": "Naviance",
+        "aliases": [
+          "naviance family connection",
+          "family connection"
+        ],
+        "tier": "rare",
+        "fact": "Langley's college visit list is posted in Naviance."
+      },
+      {
+        "canonical": "Schoology Class Page",
+        "aliases": [
+          "class of 2027 schoology",
+          "schoology class page",
+          "class schoology"
+        ],
+        "tier": "deep_cut",
+        "fact": "Each graduating class has its own Schoology page for announcements."
+      }
+    ]
+  },
+  {
+    "id": "student-life-menu",
+    "category": "Clubs",
+    "prompt": "Name a section of Langley's Student Life and Activities menu.",
+    "sourceNote": "langleyhs.fcps.edu/department/student-life-activities",
+    "answers": [
+      {
+        "canonical": "Athletics",
+        "aliases": [
+          "sports"
+        ],
+        "tier": "plankton",
+        "fact": "Athletics is the first student life page."
+      },
+      {
+        "canonical": "Clubs and Organizations",
+        "aliases": [
+          "clubs",
+          "clubs & organizations",
+          "organizations"
+        ],
+        "tier": "plankton",
+        "fact": "Clubs and Organizations lists student groups."
+      },
+      {
+        "canonical": "Student Government",
+        "aliases": [
+          "sga",
+          "student government association"
+        ],
+        "tier": "too_clever",
+        "fact": "Student Government has its own page."
+      },
+      {
+        "canonical": "Student Newspaper",
+        "aliases": [
+          "newspaper",
+          "saxon scope"
+        ],
+        "tier": "schooler",
+        "fact": "The student news magazine is The Saxon Scope."
+      },
+      {
+        "canonical": "Honor Societies",
+        "aliases": [
+          "national honor society",
+          "nhs"
+        ],
+        "tier": "schooler",
+        "fact": "Honor Societies includes National Honor Society."
+      },
+      {
+        "canonical": "Service Learning",
+        "aliases": [
+          "service"
+        ],
+        "tier": "schooler",
+        "fact": "Service Learning tracks student service."
+      },
+      {
+        "canonical": "Performing Arts",
+        "aliases": [
+          "band",
+          "chorus",
+          "orchestra",
+          "drama"
+        ],
+        "tier": "rare",
+        "fact": "Performing Arts includes band, chorus, drama and orchestra."
+      },
+      {
+        "canonical": "Class of",
+        "aliases": [
+          "class pages",
+          "class councils",
+          "class of 2027"
+        ],
+        "tier": "deep_cut",
+        "fact": "Each graduating class has a page."
+      },
+      {
+        "canonical": "Yearbook",
+        "aliases": [
+          "the shire",
+          "shire"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley's yearbook is called The Shire."
+      }
+    ]
+  },
+  {
+    "id": "student-orgs",
+    "category": "Clubs",
+    "prompt": "Name a student-run organization or event at Langley.",
+    "sourceNote": "Wikipedia: Langley High School; langleyhs.fcps.edu",
+    "answers": [
+      {
+        "canonical": "Student Government",
+        "aliases": [
+          "sga",
+          "student government association"
+        ],
+        "tier": "plankton",
+        "fact": "Student Government represents students and plans school events."
+      },
+      {
+        "canonical": "Model UN",
+        "aliases": [
+          "model united nations",
+          "mun"
+        ],
+        "tier": "plankton",
+        "fact": "Langley's Model UN team is nationally competitive."
+      },
+      {
+        "canonical": "The Saxon Scope",
+        "aliases": [
+          "saxon scope",
+          "scope"
+        ],
+        "tier": "too_clever",
+        "fact": "The Saxon Scope is Langley's award-winning student news magazine."
+      },
+      {
+        "canonical": "Relay For Life",
+        "aliases": [
+          "relay",
+          "relay for life of langley-mclean"
+        ],
+        "tier": "schooler",
+        "fact": "Relay For Life of Langley-McLean has run at Langley since 2013."
+      },
+      {
+        "canonical": "Science Olympiad",
+        "aliases": [
+          "sci oly"
+        ],
+        "tier": "schooler",
+        "fact": "The Science Olympiad team has earned state and national accolades."
+      },
+      {
+        "canonical": "Thespian Troupe 3526",
+        "aliases": [
+          "troupe 3526",
+          "thespians",
+          "international thespian society",
+          "thespian society"
+        ],
+        "tier": "rare",
+        "fact": "Many Saxon Stage students belong to Troupe 3526 of the International Thespian Society."
+      },
+      {
+        "canonical": "South Asian Student Association",
+        "aliases": [
+          "sasa"
+        ],
+        "tier": "rare",
+        "fact": "SASA holds an annual International Night."
+      },
+      {
+        "canonical": "Yearbook Staff",
+        "aliases": [
+          "yearbook",
+          "the shire",
+          "shire"
+        ],
+        "tier": "deep_cut",
+        "fact": "The yearbook is called The Shire."
+      },
+      {
+        "canonical": "Bollywood Bash",
+        "aliases": [
+          "bash"
+        ],
+        "tier": "saxillio",
+        "fact": "SASA's Bollywood Bash raised money for CHORD, which supports literacy in rural India."
+      }
+    ]
+  },
+  {
+    "id": "choirs-orchestras",
+    "category": "Courses",
+    "prompt": "Name a Langley choir or orchestra.",
+    "sourceNote": "Wikipedia: Langley High School; langleyhs.fcps.edu",
+    "answers": [
+      {
+        "canonical": "Madrigals",
+        "aliases": [
+          "madrigal singers",
+          "madrigal choir"
+        ],
+        "tier": "plankton",
+        "fact": "Madrigals is Langley's most select choir."
+      },
+      {
+        "canonical": "Concert Choir",
+        "aliases": [
+          "concert chorus"
+        ],
+        "tier": "too_clever",
+        "fact": "Concert Choir is one of five Langley choirs."
+      },
+      {
+        "canonical": "Chamber Choir",
+        "aliases": [
+          "chamber singers",
+          "chamber chorus"
+        ],
+        "tier": "schooler",
+        "fact": "Chamber Choir is part of Langley's choral program."
+      },
+      {
+        "canonical": "Treble Choir",
+        "aliases": [
+          "treble chorus",
+          "treble"
+        ],
+        "tier": "schooler",
+        "fact": "Treble Choir is one of Langley's five choirs."
+      },
+      {
+        "canonical": "Women's Select Choir",
+        "aliases": [
+          "womens select",
+          "women's select",
+          "womens select choir"
+        ],
+        "tier": "rare",
+        "fact": "Women's Select is one of Langley's five choirs."
+      },
+      {
+        "canonical": "Philharmonic Orchestra",
+        "aliases": [
+          "philharmonic"
+        ],
+        "tier": "schooler",
+        "fact": "Philharmonic is the top of Langley's three orchestras."
+      },
+      {
+        "canonical": "Symphonic Orchestra",
+        "aliases": [
+          "symphonic strings",
+          "symphonic"
+        ],
+        "tier": "rare",
+        "fact": "Symphonic is one of Langley's three orchestras."
+      },
+      {
+        "canonical": "Sinfonietta",
+        "aliases": [
+          "sinfonietta orchestra"
+        ],
+        "tier": "saxillio",
+        "fact": "Sinfonietta is one of Langley's three orchestras."
+      }
+    ]
+  },
+  {
+    "id": "band-ensembles",
+    "category": "Courses",
+    "prompt": "Name a Langley band ensemble.",
+    "sourceNote": "Wikipedia: Langley High School",
+    "answers": [
+      {
+        "canonical": "Marching Band",
+        "aliases": [
+          "marching saxons",
+          "the marching band"
+        ],
+        "tier": "plankton",
+        "fact": "The marching band performs at home football games and state competitions."
+      },
+      {
+        "canonical": "Jazz Band",
+        "aliases": [
+          "jazz ensemble"
+        ],
+        "tier": "too_clever",
+        "fact": "Jazz Band is one of Langley's six bands."
+      },
+      {
+        "canonical": "Wind Symphony",
+        "aliases": [
+          "wind symphony band"
+        ],
+        "tier": "schooler",
+        "fact": "The Wind Symphony performed at Music For All's National Festival in Indianapolis in 2017."
+      },
+      {
+        "canonical": "Wind Ensemble",
+        "aliases": [
+          "wind ensemble band"
+        ],
+        "tier": "schooler",
+        "fact": "Wind Ensemble is one of six Langley bands."
+      },
+      {
+        "canonical": "Symphonic Band",
+        "aliases": [
+          "symphonic"
+        ],
+        "tier": "rare",
+        "fact": "Symphonic Band is one of six Langley bands."
+      },
+      {
+        "canonical": "Percussion Ensemble",
+        "aliases": [
+          "percussion",
+          "drumline"
+        ],
+        "tier": "deep_cut",
+        "fact": "Percussion Ensemble is one of six Langley bands."
+      },
+      {
+        "canonical": "Color Guard",
+        "aliases": [
+          "colorguard",
+          "color guard team"
+        ],
+        "tier": "saxillio",
+        "fact": "The award-winning Color Guard performs with the marching band."
+      }
+    ]
+  },
+  {
+    "id": "music-travel",
+    "category": "Courses",
+    "prompt": "Name a place Langley music groups have traveled to.",
+    "sourceNote": "Wikipedia: Langley High School",
+    "answers": [
+      {
+        "canonical": "Chicago",
+        "aliases": [
+          "chicago illinois"
+        ],
+        "tier": "plankton",
+        "fact": "The Langley band performed in Chicago in 2015."
+      },
+      {
+        "canonical": "Los Angeles",
+        "aliases": [
+          "la",
+          "los angeles california"
+        ],
+        "tier": "plankton",
+        "fact": "The Langley band performed in Los Angeles in 2016."
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [
+          "españa"
+        ],
+        "tier": "too_clever",
+        "fact": "The Langley band performed in Spain in 2014."
+      },
+      {
+        "canonical": "Italy",
+        "aliases": [
+          "rome",
+          "florence"
+        ],
+        "tier": "schooler",
+        "fact": "In 2018 the Wind Symphony performed in cathedrals in Rome and Florence."
+      },
+      {
+        "canonical": "Orlando",
+        "aliases": [
+          "orlando florida"
+        ],
+        "tier": "schooler",
+        "fact": "Langley choirs have competed in Orlando."
+      },
+      {
+        "canonical": "San Diego",
+        "aliases": [
+          "san diego california"
+        ],
+        "tier": "rare",
+        "fact": "Langley choirs have competed in San Diego."
+      },
+      {
+        "canonical": "Prague",
+        "aliases": [
+          "czech republic",
+          "czechia"
+        ],
+        "tier": "rare",
+        "fact": "Langley choirs have competed in Prague."
+      },
+      {
+        "canonical": "Indianapolis",
+        "aliases": [
+          "indy",
+          "indianapolis indiana"
+        ],
+        "tier": "deep_cut",
+        "fact": "The Wind Symphony performed at the Music For All National Festival in Indianapolis in 2017."
+      },
+      {
+        "canonical": "Salzburg",
+        "aliases": [
+          "austria"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley choirs have competed in Salzburg."
+      }
+    ]
+  },
+  {
+    "id": "saxon-stage-shows",
+    "category": "Courses",
+    "prompt": "Name a show Saxon Stage has produced.",
+    "sourceNote": "Wikipedia: Langley High School; Saxon Stage seasons",
+    "answers": [
+      {
+        "canonical": "Grease",
+        "aliases": [
+          "grease the musical"
+        ],
+        "tier": "plankton",
+        "fact": "Saxon Stage staged Grease in 2011–12 and again in 2025–26."
+      },
+      {
+        "canonical": "Romeo and Juliet",
+        "aliases": [
+          "romeo & juliet",
+          "romeo and juliet shakespeare"
+        ],
+        "tier": "plankton",
+        "fact": "Saxon Stage performed Romeo and Juliet in 2012–13 and 2019–20."
+      },
+      {
+        "canonical": "Beauty and the Beast",
+        "aliases": [
+          "beauty & the beast"
+        ],
+        "tier": "too_clever",
+        "fact": "Beauty and the Beast was the 2024–25 fall production."
+      },
+      {
+        "canonical": "Alice in Wonderland",
+        "aliases": [
+          "alice"
+        ],
+        "tier": "too_clever",
+        "fact": "Alice in Wonderland was the 2023–24 fall production."
+      },
+      {
+        "canonical": "Mamma Mia!",
+        "aliases": [
+          "mamma mia"
+        ],
+        "tier": "schooler",
+        "fact": "Mamma Mia! was the 2018–19 spring musical."
+      },
+      {
+        "canonical": "Chicago",
+        "aliases": [
+          "chicago the musical"
+        ],
+        "tier": "schooler",
+        "fact": "Chicago was the 2015–16 spring musical."
+      },
+      {
+        "canonical": "Guys and Dolls",
+        "aliases": [
+          "guys & dolls"
+        ],
+        "tier": "schooler",
+        "fact": "Guys and Dolls was the 2023–24 musical."
+      },
+      {
+        "canonical": "The Crucible",
+        "aliases": [
+          "crucible"
+        ],
+        "tier": "schooler",
+        "fact": "The Crucible was Saxon Stage's 2011–12 spring show."
+      },
+      {
+        "canonical": "Little Women",
+        "aliases": [
+          "little women play"
+        ],
+        "tier": "rare",
+        "fact": "Little Women was the 2013–14 fall production."
+      },
+      {
+        "canonical": "Urinetown",
+        "aliases": [
+          "urinetown the musical"
+        ],
+        "tier": "rare",
+        "fact": "Urinetown was the 2022–23 musical."
+      },
+      {
+        "canonical": "Evita",
+        "aliases": [
+          "evita musical"
+        ],
+        "tier": "rare",
+        "fact": "Evita was the 2017–18 spring musical."
+      },
+      {
+        "canonical": "Murder on the Orient Express",
+        "aliases": [
+          "orient express"
+        ],
+        "tier": "rare",
+        "fact": "Saxon Stage performed it in 2021–22 and at VTF 2022."
+      },
+      {
+        "canonical": "The Man Who Came to Dinner",
+        "aliases": [
+          "man who came to dinner"
+        ],
+        "tier": "deep_cut",
+        "fact": "The Man Who Came to Dinner was the 2022–23 fall production."
+      },
+      {
+        "canonical": "Harvey",
+        "aliases": [
+          "harvey the play"
+        ],
+        "tier": "deep_cut",
+        "fact": "Harvey was the 2016–17 fall production."
+      },
+      {
+        "canonical": "Gypsy",
+        "aliases": [
+          "gypsy the musical"
+        ],
+        "tier": "deep_cut",
+        "fact": "Gypsy was the 2016–17 spring musical."
+      },
+      {
+        "canonical": "The Mousetrap",
+        "aliases": [
+          "mousetrap"
+        ],
+        "tier": "deep_cut",
+        "fact": "The Mousetrap was the 2024–25 spring play."
+      },
+      {
+        "canonical": "The Lightning Thief",
+        "aliases": [
+          "percy jackson musical",
+          "lightning thief"
+        ],
+        "tier": "deep_cut",
+        "fact": "The Lightning Thief was the 2021–22 student-directed show."
+      },
+      {
+        "canonical": "Biloxi Blues",
+        "aliases": [
+          "biloxi"
+        ],
+        "tier": "saxillio",
+        "fact": "Biloxi Blues was the 2018–19 fall production."
+      },
+      {
+        "canonical": "The Dining Room",
+        "aliases": [
+          "dining room"
+        ],
+        "tier": "saxillio",
+        "fact": "The Dining Room was the 2017–18 fall production."
+      }
+    ]
+  },
+  {
+    "id": "one-act-plays",
+    "category": "Courses",
+    "prompt": "Name a one-act play Saxon Stage has performed in the VHSL One-Act competition.",
+    "sourceNote": "Wikipedia: Langley High School",
+    "answers": [
+      {
+        "canonical": "Pillowtalk",
+        "aliases": [
+          "pillow talk"
+        ],
+        "tier": "schooler",
+        "fact": "Pillowtalk won first place at the VHSL Class 6 state competition in 2019."
+      },
+      {
+        "canonical": "Never Swim Alone",
+        "aliases": [
+          "never swim alone play"
+        ],
+        "tier": "schooler",
+        "fact": "Never Swim Alone placed first in district, regional and state in 2021."
+      },
+      {
+        "canonical": "Fearful Symmetry",
+        "aliases": [
+          "fearful symetry"
+        ],
+        "tier": "rare",
+        "fact": "Fearful Symmetry won the VHSL Liberty Conference 6A title in January 2014."
+      },
+      {
+        "canonical": "A Jury of Her Peers",
+        "aliases": [
+          "jury of her peers"
+        ],
+        "tier": "rare",
+        "fact": "A Jury of Her Peers placed third in the Region 6 North competition in 2020."
+      },
+      {
+        "canonical": "Fortress",
+        "aliases": [
+          "fortress play"
+        ],
+        "tier": "deep_cut",
+        "fact": "Fortress placed second in the district and regional VHSL competition in 2023."
+      },
+      {
+        "canonical": "26 Pebbles",
+        "aliases": [
+          "twenty six pebbles",
+          "26 pebbles play"
+        ],
+        "tier": "deep_cut",
+        "fact": "26 Pebbles was performed at VTF 2022."
+      },
+      {
+        "canonical": "Tracks",
+        "aliases": [
+          "tracks play"
+        ],
+        "tier": "saxillio",
+        "fact": "Tracks is the 2025–26 VHSL one-act."
+      }
+    ]
+  },
+  {
+    "id": "academic-competitions",
+    "category": "Clubs",
+    "prompt": "Name an academic competition or program Langley students take part in.",
+    "sourceNote": "Wikipedia: Langley High School",
+    "answers": [
+      {
+        "canonical": "Model UN",
+        "aliases": [
+          "model united nations",
+          "mun",
+          "vimunc"
+        ],
+        "tier": "plankton",
+        "fact": "Langley hosts VIMUNC and is nationally competitive."
+      },
+      {
+        "canonical": "Science Olympiad",
+        "aliases": [
+          "sci oly"
+        ],
+        "tier": "too_clever",
+        "fact": "Langley's Science Olympiad team has earned state and national accolades."
+      },
+      {
+        "canonical": "Science Fair",
+        "aliases": [
+          "fairfax county science and engineering fair",
+          "science and engineering fair"
+        ],
+        "tier": "schooler",
+        "fact": "Langley's top science fair winners attend the Fairfax County Science and Engineering Fair."
+      },
+      {
+        "canonical": "Scholastic Bowl",
+        "aliases": [
+          "quiz bowl"
+        ],
+        "tier": "schooler",
+        "fact": "Scholastic Bowl won VHSL state titles in 2014, 2015 and 2016."
+      },
+      {
+        "canonical": "Cappies",
+        "aliases": [
+          "cappies program",
+          "critics and awards program"
+        ],
+        "tier": "rare",
+        "fact": "Langley participates in the National Capital Area Cappies program."
+      },
+      {
+        "canonical": "VHSL One-Act Play",
+        "aliases": [
+          "one act",
+          "one-act competition",
+          "vhsl one act"
+        ],
+        "tier": "rare",
+        "fact": "Saxon Stage is a regular competitor in the VHSL One-Act Play competition."
+      },
+      {
+        "canonical": "Thespys",
+        "aliases": [
+          "thespian festival",
+          "virginia thespian festival",
+          "vtf"
+        ],
+        "tier": "deep_cut",
+        "fact": "Students can compete in Thespys at the Virginia Thespian Festival."
+      },
+      {
+        "canonical": "Intel ISEF",
+        "aliases": [
+          "isef",
+          "international science and engineering fair"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley students have won ISEF grand awards, including in 2009, 2010, 2011 and 2012."
+      }
+    ]
+  },
+  {
+    "id": "advanced-math",
+    "category": "Courses",
+    "prompt": "Name a math course offered at Langley.",
+    "sourceNote": "Wikipedia: Langley High School; FCPS course catalog",
+    "answers": [
+      {
+        "canonical": "Algebra 1",
+        "aliases": [
+          "algebra i",
+          "algebra one"
+        ],
+        "tier": "plankton",
+        "fact": "Algebra 1 is a core math course."
+      },
+      {
+        "canonical": "Geometry",
+        "aliases": [
+          "honors geometry"
+        ],
+        "tier": "plankton",
+        "fact": "Geometry is a core math course."
+      },
+      {
+        "canonical": "Algebra 2",
+        "aliases": [
+          "algebra ii",
+          "algebra two"
+        ],
+        "tier": "too_clever",
+        "fact": "Algebra 2 is a core math course."
+      },
+      {
+        "canonical": "Precalculus",
+        "aliases": [
+          "pre calculus",
+          "pre-calc",
+          "precalc"
+        ],
+        "tier": "too_clever",
+        "fact": "Precalculus leads into AP Calculus."
+      },
+      {
+        "canonical": "AP Calculus AB",
+        "aliases": [
+          "calc ab",
+          "ap calc ab",
+          "calculus ab"
+        ],
+        "tier": "schooler",
+        "fact": "AP Calculus AB is a common senior-year course."
+      },
+      {
+        "canonical": "AP Calculus BC",
+        "aliases": [
+          "calc bc",
+          "ap calc bc",
+          "calculus bc"
+        ],
+        "tier": "schooler",
+        "fact": "AP Calculus BC covers more topics than AB."
+      },
+      {
+        "canonical": "AP Statistics",
+        "aliases": [
+          "ap stats",
+          "statistics"
+        ],
+        "tier": "schooler",
+        "fact": "AP Statistics is offered at Langley."
+      },
+      {
+        "canonical": "Multivariable Calculus",
+        "aliases": [
+          "multivariable",
+          "multi var",
+          "calc 3",
+          "calculus 3"
+        ],
+        "tier": "rare",
+        "fact": "Langley offers Multivariable Calculus."
+      },
+      {
+        "canonical": "Linear Algebra",
+        "aliases": [
+          "linear"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley offers Linear Algebra."
+      }
+    ]
+  },
+  {
+    "id": "langley-brand",
+    "category": "Traditions",
+    "prompt": "Name a color, name, or symbol of Langley's school identity.",
+    "sourceNote": "Wikipedia: Langley High School",
+    "answers": [
+      {
+        "canonical": "Green",
+        "aliases": [
+          "forest green"
+        ],
+        "tier": "plankton",
+        "fact": "The school colors are forest green and old gold, with white as a trim color."
+      },
+      {
+        "canonical": "Gold",
+        "aliases": [
+          "old gold"
+        ],
+        "tier": "plankton",
+        "fact": "The school colors are forest green and old gold, with white as a trim color."
+      },
+      {
+        "canonical": "Saxons",
+        "aliases": [
+          "saxon",
+          "the saxons"
+        ],
+        "tier": "too_clever",
+        "fact": "The Saxons nickname was chosen by the school steering committee."
+      },
+      {
+        "canonical": "Otto the Saxon",
+        "aliases": [
+          "otto"
+        ],
+        "tier": "schooler",
+        "fact": "Otto the Saxon is Langley's mascot."
+      },
+      {
+        "canonical": "White",
+        "aliases": [
+          "white trim"
+        ],
+        "tier": "rare",
+        "fact": "White is the trim color in Langley's school colors."
+      },
+      {
+        "canonical": "Langley Manor",
+        "aliases": [
+          "manor"
+        ],
+        "tier": "deep_cut",
+        "fact": "The school is named for Thomas Lee's British estate, Langley Manor."
+      },
+      {
+        "canonical": "Thomas Lee",
+        "aliases": [
+          "lee"
+        ],
+        "tier": "saxillio",
+        "fact": "Thomas Lee envisioned the colonies as a nation whose capital would sit on the Potomac between Great Falls and Little Falls."
+      }
+    ]
+  },
+  {
+    "id": "alumni-screen",
+    "category": "Traditions",
+    "prompt": "Name a Langley alum who works in film, TV, or comedy.",
+    "sourceNote": "Wikipedia: Langley High School alumni",
+    "answers": [
+      {
+        "canonical": "Lauren Graham",
+        "aliases": [
+          "graham"
+        ],
+        "tier": "plankton",
+        "fact": "Lauren Graham starred in Gilmore Girls and Parenthood."
+      },
+      {
+        "canonical": "Ross Butler",
+        "aliases": [
+          "butler"
+        ],
+        "tier": "too_clever",
+        "fact": "Ross Butler starred in 13 Reasons Why and Shazam!"
+      },
+      {
+        "canonical": "Michael Arndt",
+        "aliases": [
+          "arndt"
+        ],
+        "tier": "schooler",
+        "fact": "Michael Arndt won an Academy Award for the screenplay of Little Miss Sunshine."
+      },
+      {
+        "canonical": "Ashley Iaconetti",
+        "aliases": [
+          "iaconetti"
+        ],
+        "tier": "schooler",
+        "fact": "Ashley Iaconetti is a reality TV personality known for The Bachelor."
+      },
+      {
+        "canonical": "Rosebud Baker",
+        "aliases": [
+          "baker"
+        ],
+        "tier": "rare",
+        "fact": "Rosebud Baker is a comedian, actress and writer."
+      },
+      {
+        "canonical": "Paula Cale",
+        "aliases": [
+          "cale"
+        ],
+        "tier": "rare",
+        "fact": "Paula Cale acted in the TV series Providence."
+      },
+      {
+        "canonical": "Brian Basset",
+        "aliases": [
+          "basset"
+        ],
+        "tier": "deep_cut",
+        "fact": "Brian Basset created the comic strips Adam@home and Red and Rover."
+      },
+      {
+        "canonical": "Juliet Huddy",
+        "aliases": [
+          "huddy"
+        ],
+        "tier": "saxillio",
+        "fact": "Juliet Huddy is a talk radio host."
+      }
+    ]
+  },
+  {
+    "id": "alumni-sports-media",
+    "category": "Athletics",
+    "prompt": "Name a Langley alum who works in or played professional sports.",
+    "sourceNote": "Wikipedia: Langley High School alumni",
+    "answers": [
+      {
+        "canonical": "Bruce Allen",
+        "aliases": [
+          "allen"
+        ],
+        "tier": "plankton",
+        "fact": "Bruce Allen is a former general manager of the Tampa Bay Buccaneers and Washington Redskins."
+      },
+      {
+        "canonical": "Steve Czaban",
+        "aliases": [
+          "czaban"
+        ],
+        "tier": "too_clever",
+        "fact": "Steve Czaban is a sports radio personality."
+      },
+      {
+        "canonical": "Jay Sborz",
+        "aliases": [
+          "sborz"
+        ],
+        "tier": "schooler",
+        "fact": "Jay Sborz played professional baseball for the Detroit Tigers."
+      },
+      {
+        "canonical": "Lauren Shehadi",
+        "aliases": [
+          "shehadi"
+        ],
+        "tier": "schooler",
+        "fact": "Lauren Shehadi is a sportscaster."
+      },
+      {
+        "canonical": "Suzy Cobb Germain",
+        "aliases": [
+          "cobb germain",
+          "suzy germain"
+        ],
+        "tier": "rare",
+        "fact": "Suzy Cobb Germain made one appearance for the US women's national soccer team."
+      },
+      {
+        "canonical": "Sean McInerney",
+        "aliases": [
+          "mcinerney"
+        ],
+        "tier": "deep_cut",
+        "fact": "Sean McInerney played defensive end for the Chicago Bears during the 1987 NFLPA strike."
+      },
+      {
+        "canonical": "Daniel Dixon",
+        "aliases": [
+          "dixon"
+        ],
+        "tier": "deep_cut",
+        "fact": "Daniel Dixon, class of 2012, is head coach of the Oklahoma City Blue."
+      },
+      {
+        "canonical": "Jacob Labovitz",
+        "aliases": [
+          "labovitz"
+        ],
+        "tier": "saxillio",
+        "fact": "Jacob Labovitz, class of 2017, played soccer for Greenville Triumph."
+      }
+    ]
+  },
+  {
+    "id": "alumni-public-service",
+    "category": "Traditions",
+    "prompt": "Name a Langley alum who has served in government or public service.",
+    "sourceNote": "Wikipedia: Langley High School alumni",
+    "answers": [
+      {
+        "canonical": "Jim Hagedorn",
+        "aliases": [
+          "hagedorn"
+        ],
+        "tier": "schooler",
+        "fact": "Jim Hagedorn was a US Congressman."
+      },
+      {
+        "canonical": "Thomas B. Griffith",
+        "aliases": [
+          "tom griffith",
+          "griffith",
+          "judge griffith"
+        ],
+        "tier": "schooler",
+        "fact": "Thomas B. Griffith served on the US Court of Appeals for the D.C. Circuit."
+      },
+      {
+        "canonical": "Rip Sullivan",
+        "aliases": [
+          "sullivan"
+        ],
+        "tier": "rare",
+        "fact": "Rip Sullivan is a member of the Virginia House of Delegates."
+      },
+      {
+        "canonical": "Randy Minchew",
+        "aliases": [
+          "minchew"
+        ],
+        "tier": "rare",
+        "fact": "Randy Minchew was a member of the Virginia House of Delegates."
+      },
+      {
+        "canonical": "Ian Brzezinski",
+        "aliases": [
+          "brzezinski"
+        ],
+        "tier": "deep_cut",
+        "fact": "Ian Brzezinski was Deputy Assistant Secretary of Defense for Europe and NATO Policy."
+      },
+      {
+        "canonical": "Elizabeth Moore Aubin",
+        "aliases": [
+          "aubin",
+          "elizabeth aubin"
+        ],
+        "tier": "deep_cut",
+        "fact": "Elizabeth Moore Aubin was the US ambassador to Algeria."
+      },
+      {
+        "canonical": "Dwight Holton",
+        "aliases": [
+          "holton"
+        ],
+        "tier": "saxillio",
+        "fact": "Dwight Holton served as US Attorney for the District of Oregon."
+      },
+      {
+        "canonical": "Michael Studeman",
+        "aliases": [
+          "studeman"
+        ],
+        "tier": "saxillio",
+        "fact": "Michael Studeman is a US Navy rear admiral who led the Office of Naval Intelligence."
+      }
+    ]
+  },
+  {
+    "id": "alumni-science-business",
+    "category": "Traditions",
+    "prompt": "Name a Langley alum known in business, science, or technology.",
+    "sourceNote": "Wikipedia: Langley High School alumni",
+    "answers": [
+      {
+        "canonical": "Jeremy Stoppelman",
+        "aliases": [
+          "stoppelman"
+        ],
+        "tier": "plankton",
+        "fact": "Jeremy Stoppelman co-founded and leads Yelp."
+      },
+      {
+        "canonical": "G. David Low",
+        "aliases": [
+          "david low",
+          "low"
+        ],
+        "tier": "too_clever",
+        "fact": "G. David Low was a NASA astronaut."
+      },
+      {
+        "canonical": "Vijay Pande",
+        "aliases": [
+          "vijay s pande",
+          "pande"
+        ],
+        "tier": "schooler",
+        "fact": "Vijay Pande founded Folding@home."
+      },
+      {
+        "canonical": "Jack Abraham",
+        "aliases": [
+          "abraham"
+        ],
+        "tier": "schooler",
+        "fact": "Jack Abraham is an entrepreneur and investor."
+      },
+      {
+        "canonical": "Timothy C. May",
+        "aliases": [
+          "tim may",
+          "timothy may"
+        ],
+        "tier": "rare",
+        "fact": "Tim May was a cypherpunk and chief scientist at Intel."
+      },
+      {
+        "canonical": "Matt Kaufmann",
+        "aliases": [
+          "kaufmann"
+        ],
+        "tier": "rare",
+        "fact": "Matt Kaufmann won the 2005 ACM Software System Award."
+      },
+      {
+        "canonical": "Thomas Holtz",
+        "aliases": [
+          "holtz",
+          "tom holtz"
+        ],
+        "tier": "deep_cut",
+        "fact": "Thomas Holtz is a vertebrate paleontologist."
+      },
+      {
+        "canonical": "Meejin Yoon",
+        "aliases": [
+          "yoon"
+        ],
+        "tier": "deep_cut",
+        "fact": "Meejin Yoon is an architect and dean at Cornell."
+      },
+      {
+        "canonical": "Michael J. Hicks",
+        "aliases": [
+          "mike hicks",
+          "hicks"
+        ],
+        "tier": "saxillio",
+        "fact": "Michael J. Hicks is an economist at Ball State University."
+      }
+    ]
+  },
+  {
+    "id": "hall-of-fame",
+    "category": "Athletics",
+    "prompt": "Name a 2026–27 Langley Athletic Hall of Fame inductee.",
+    "sourceNote": "langleyhs.fcps.edu/features/hall-fame-2026-2027",
+    "answers": [
+      {
+        "canonical": "Danny Hosley",
+        "aliases": [
+          "hosley"
+        ],
+        "tier": "rare",
+        "fact": "Danny Hosley was inducted for baseball and football."
+      },
+      {
+        "canonical": "Janet Ciciarelli",
+        "aliases": [
+          "ciciarelli"
+        ],
+        "tier": "rare",
+        "fact": "Janet Ciciarelli was inducted for softball."
+      },
+      {
+        "canonical": "Taline Tahmassian",
+        "aliases": [
+          "tahmassian"
+        ],
+        "tier": "deep_cut",
+        "fact": "Taline Tahmassian was inducted for girls soccer."
+      },
+      {
+        "canonical": "David Helmer",
+        "aliases": [
+          "helmer"
+        ],
+        "tier": "deep_cut",
+        "fact": "David Helmer was inducted for wrestling and football."
+      },
+      {
+        "canonical": "Alex Devlin",
+        "aliases": [
+          "devlin"
+        ],
+        "tier": "deep_cut",
+        "fact": "Alex Devlin was inducted for lacrosse, football and basketball."
+      },
+      {
+        "canonical": "2017 Golf Team",
+        "aliases": [
+          "2017 boys golf",
+          "2017 golf",
+          "golf team"
+        ],
+        "tier": "saxillio",
+        "fact": "The 2017 boys golf team was inducted into the Hall of Fame."
+      }
+    ]
+  },
+  {
+    "id": "fcps-leaders",
+    "category": "Teachers",
+    "prompt": "Name an FCPS leader or office connected to Langley.",
+    "sourceNote": "fcps.edu",
+    "answers": [
+      {
+        "canonical": "Dr. Michelle Reid",
+        "aliases": [
+          "michelle reid",
+          "reid",
+          "superintendent reid",
+          "dr reid"
+        ],
+        "tier": "plankton",
+        "fact": "Dr. Michelle Reid is the FCPS superintendent."
+      },
+      {
+        "canonical": "Region 1",
+        "aliases": [
+          "region one",
+          "region 1 office"
+        ],
+        "tier": "schooler",
+        "fact": "Langley is part of FCPS Region 1."
+      },
+      {
+        "canonical": "Gatehouse Administration Center",
+        "aliases": [
+          "gatehouse",
+          "gatehouse road"
+        ],
+        "tier": "rare",
+        "fact": "The FCPS Gatehouse Administration Center is at 8115 Gatehouse Road in Falls Church."
+      },
+      {
+        "canonical": "Fairfax County School Board",
+        "aliases": [
+          "school board"
+        ],
+        "tier": "too_clever",
+        "fact": "The Fairfax County School Board governs FCPS."
+      },
+      {
+        "canonical": "Douglas Tyson",
+        "aliases": [
+          "doug tyson",
+          "tyson"
+        ],
+        "tier": "deep_cut",
+        "fact": "Douglas A. Tyson was the Region 1 assistant superintendent in 2024."
+      },
+      {
+        "canonical": "Educate Fairfax",
+        "aliases": [
+          "educate fairfax foundation"
+        ],
+        "tier": "saxillio",
+        "fact": "Educate Fairfax is FCPS's educational foundation partner."
+      }
+    ]
+  },
+  {
+    "id": "class27-calendar",
+    "category": "Traditions",
+    "prompt": "Name a date on the Class of 2027's senior calendar.",
+    "sourceNote": "This Week at Langley (langleyhs.fcps.edu newsletters)",
+    "answers": [
+      {
+        "canonical": "June 7",
+        "aliases": [
+          "6/7",
+          "june 7th",
+          "june seventh",
+          "graduation day",
+          "graduation"
+        ],
+        "tier": "plankton",
+        "fact": "Class of 2027 graduation is Monday, June 7 at 2:00 PM at DAR Constitution Hall."
+      },
+      {
+        "canonical": "August 27",
+        "aliases": [
+          "8/27",
+          "august 27th",
+          "aug 27"
+        ],
+        "tier": "too_clever",
+        "fact": "The Senior Class Dinner (5:30 PM) and Senior College Night (6:30 PM) are on Thursday, August 27."
+      },
+      {
+        "canonical": "September 8",
+        "aliases": [
+          "9/8",
+          "september 8th",
+          "sept 8",
+          "back to school night"
+        ],
+        "tier": "schooler",
+        "fact": "Back to School Night is September 8."
+      },
+      {
+        "canonical": "August 18",
+        "aliases": [
+          "8/18",
+          "august 18th",
+          "aug 18"
+        ],
+        "tier": "schooler",
+        "fact": "One of the two College Application/Essay Workshop dates for the Class of 2027."
+      },
+      {
+        "canonical": "June 18",
+        "aliases": [
+          "6/18",
+          "june 18th"
+        ],
+        "tier": "rare",
+        "fact": "The other College Application/Essay Workshop date for the Class of 2027."
+      },
+      {
+        "canonical": "July 30",
+        "aliases": [
+          "7/30",
+          "july 30th"
+        ],
+        "tier": "rare",
+        "fact": "Class of 2027 senior portrait dates ran July 30 to 31."
+      },
+      {
+        "canonical": "May 28",
+        "aliases": [
+          "5/28",
+          "may 28th"
+        ],
+        "tier": "deep_cut",
+        "fact": "Senior portrait sessions also ran May 28 and 29."
+      },
+      {
+        "canonical": "June 9",
+        "aliases": [
+          "6/9",
+          "june 9th"
+        ],
+        "tier": "saxillio",
+        "fact": "Rising Senior Portraits ran June 9 to 11."
+      }
+    ]
+  },
+  {
+    "id": "senior-year-events",
+    "category": "Traditions",
+    "prompt": "Name a senior-year event or tradition at Langley.",
+    "sourceNote": "This Week at Langley (langleyhs.fcps.edu newsletters)",
+    "answers": [
+      {
+        "canonical": "Graduation",
+        "aliases": [
+          "commencement",
+          "graduation ceremony"
+        ],
+        "tier": "plankton",
+        "fact": "Langley graduates at DAR Constitution Hall in Washington, D.C."
+      },
+      {
+        "canonical": "Senior Portraits",
+        "aliases": [
+          "senior pictures",
+          "rising senior portraits",
+          "senior photos"
+        ],
+        "tier": "too_clever",
+        "fact": "Rising Senior Portraits are taken with Legacy Studios."
+      },
+      {
+        "canonical": "Senior Dinner",
+        "aliases": [
+          "senior class dinner",
+          "class dinner"
+        ],
+        "tier": "schooler",
+        "fact": "The Class of 2027's Senior Class Dinner is catered by Cafe Rio."
+      },
+      {
+        "canonical": "Senior Night",
+        "aliases": [
+          "senior college night",
+          "college night",
+          "senior night program"
+        ],
+        "tier": "schooler",
+        "fact": "Student Services hosts a Senior Night program for students and parents."
+      },
+      {
+        "canonical": "Graduation Rehearsal",
+        "aliases": [
+          "mandatory graduation rehearsal",
+          "rehearsal"
+        ],
+        "tier": "schooler",
+        "fact": "Seniors attend mandatory graduation rehearsals in early June."
+      },
+      {
+        "canonical": "Senior Awards",
+        "aliases": [
+          "senior awards ceremony"
+        ],
+        "tier": "rare",
+        "fact": "Senior Awards are held in the auditorium."
+      },
+      {
+        "canonical": "Senior Breakfast",
+        "aliases": [
+          "class breakfast"
+        ],
+        "tier": "rare",
+        "fact": "Senior Breakfast is held in the cafeteria."
+      },
+      {
+        "canonical": "Senior Class Field Trip",
+        "aliases": [
+          "senior trip",
+          "class field trip"
+        ],
+        "tier": "deep_cut",
+        "fact": "Seniors take a class field trip in early June."
+      },
+      {
+        "canonical": "Clap Out",
+        "aliases": [
+          "clap outs",
+          "senior clap out",
+          "clapout"
+        ],
+        "tier": "deep_cut",
+        "fact": "Underclassmen cheer seniors in the Class of 2026 Clap Outs."
+      },
+      {
+        "canonical": "Langley Leap",
+        "aliases": [
+          "leap"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley Leap lets seniors finish the year with an internship or experience instead of end-of-year exams."
+      },
+      {
+        "canonical": "All Night Grad Party",
+        "aliases": [
+          "grad party",
+          "all-night grad party"
+        ],
+        "tier": "saxillio",
+        "fact": "The All Night Grad Party is a post-graduation celebration for seniors."
+      }
+    ]
+  },
+  {
+    "id": "state-titles-since-2023",
+    "category": "Athletics",
+    "prompt": "Name a Langley team that has won a state title since 2023.",
+    "sourceNote": "Langley championship list (Wikipedia) and langleyhs.fcps.edu",
+    "answers": [
+      {
+        "canonical": "Boys Golf",
+        "aliases": [
+          "golf"
+        ],
+        "tier": "plankton",
+        "fact": "Boys golf won the state title in 2024."
+      },
+      {
+        "canonical": "Girls Tennis",
+        "aliases": [
+          "girls tennis team"
+        ],
+        "tier": "plankton",
+        "fact": "Girls tennis won state titles in 2023 and 2024 and was celebrated as state champions again in June 2026."
+      },
+      {
+        "canonical": "Boys Tennis",
+        "aliases": [
+          "tennis",
+          "boys tennis team"
+        ],
+        "tier": "too_clever",
+        "fact": "Boys tennis won state titles in 2023 and 2024."
+      },
+      {
+        "canonical": "Ice Hockey",
+        "aliases": [
+          "hockey",
+          "varsity ice hockey"
+        ],
+        "tier": "schooler",
+        "fact": "Ice hockey has won NVSHL Virginia state titles in 2023, 2024 and 2025."
+      },
+      {
+        "canonical": "Baseball",
+        "aliases": [
+          "boys baseball"
+        ],
+        "tier": "rare",
+        "fact": "Baseball won a state title in 2025."
+      },
+      {
+        "canonical": "Girls Volleyball",
+        "aliases": [
+          "volleyball"
+        ],
+        "tier": "deep_cut",
+        "fact": "The school website says girls volleyball has won four state titles since 2013, including back-to-back titles."
+      },
+      {
+        "canonical": "Boys Soccer",
+        "aliases": [
+          "soccer"
+        ],
+        "tier": "saxillio",
+        "fact": "Boys soccer last won a state title in 2022, just before the Class of 2027 arrived."
+      }
+    ]
+  },
+  {
+    "id": "virginia-public-universities",
+    "category": "Community",
+    "prompt": "Name a Virginia public university.",
+    "sourceNote": "Commonwealth of Virginia higher education",
+    "answers": [
+      {
+        "canonical": "University of Virginia",
+        "aliases": [
+          "uva",
+          "virginia",
+          "u.va",
+          "uva charlottesville"
+        ],
+        "tier": "plankton",
+        "fact": "UVA is in Charlottesville."
+      },
+      {
+        "canonical": "Virginia Tech",
+        "aliases": [
+          "vt",
+          "virginia polytechnic",
+          "virginia polytechnic institute"
+        ],
+        "tier": "plankton",
+        "fact": "Virginia Tech is in Blacksburg."
+      },
+      {
+        "canonical": "James Madison University",
+        "aliases": [
+          "jmu",
+          "james madison",
+          "madison"
+        ],
+        "tier": "too_clever",
+        "fact": "JMU is in Harrisonburg."
+      },
+      {
+        "canonical": "George Mason University",
+        "aliases": [
+          "gmu",
+          "george mason",
+          "mason"
+        ],
+        "tier": "too_clever",
+        "fact": "George Mason is based in Fairfax."
+      },
+      {
+        "canonical": "William and Mary",
+        "aliases": [
+          "w&m",
+          "college of william and mary",
+          "william & mary",
+          "wm"
+        ],
+        "tier": "schooler",
+        "fact": "William & Mary is in Williamsburg."
+      },
+      {
+        "canonical": "Virginia Commonwealth University",
+        "aliases": [
+          "vcu"
+        ],
+        "tier": "schooler",
+        "fact": "VCU is in Richmond."
+      },
+      {
+        "canonical": "Old Dominion University",
+        "aliases": [
+          "odu"
+        ],
+        "tier": "rare",
+        "fact": "ODU is in Norfolk."
+      },
+      {
+        "canonical": "Christopher Newport University",
+        "aliases": [
+          "cnu"
+        ],
+        "tier": "rare",
+        "fact": "CNU is in Newport News."
+      },
+      {
+        "canonical": "University of Mary Washington",
+        "aliases": [
+          "umw",
+          "mary washington"
+        ],
+        "tier": "deep_cut",
+        "fact": "UMW is in Fredericksburg."
+      },
+      {
+        "canonical": "Radford University",
+        "aliases": [
+          "radford"
+        ],
+        "tier": "deep_cut",
+        "fact": "Radford is in southwest Virginia."
+      },
+      {
+        "canonical": "Longwood University",
+        "aliases": [
+          "longwood"
+        ],
+        "tier": "deep_cut",
+        "fact": "Longwood is in Farmville."
+      },
+      {
+        "canonical": "Virginia Military Institute",
+        "aliases": [
+          "vmi"
+        ],
+        "tier": "saxillio",
+        "fact": "VMI is in Lexington."
+      }
+    ]
+  },
+  {
+    "id": "senior-checklist",
+    "category": "School Life",
+    "prompt": "Name something on a high school senior's college application checklist.",
+    "sourceNote": "Common college application process",
+    "answers": [
+      {
+        "canonical": "Common App",
+        "aliases": [
+          "common application",
+          "commonapp"
+        ],
+        "tier": "plankton",
+        "fact": "The Common App lets students apply to many colleges at once."
+      },
+      {
+        "canonical": "Essay",
+        "aliases": [
+          "personal statement",
+          "college essay",
+          "application essay"
+        ],
+        "tier": "plankton",
+        "fact": "Langley hosts a College Application/Essay Workshop for the Class of 2027."
+      },
+      {
+        "canonical": "Transcript",
+        "aliases": [
+          "official transcript",
+          "transcripts"
+        ],
+        "tier": "too_clever",
+        "fact": "Students request transcripts through Langley."
+      },
+      {
+        "canonical": "SAT",
+        "aliases": [
+          "sat score",
+          "act",
+          "test scores",
+          "sat or act"
+        ],
+        "tier": "too_clever",
+        "fact": "Many schools accept SAT or ACT scores."
+      },
+      {
+        "canonical": "FAFSA",
+        "aliases": [
+          "financial aid",
+          "free application for federal student aid"
+        ],
+        "tier": "schooler",
+        "fact": "FAFSA is the federal financial aid form."
+      },
+      {
+        "canonical": "Letters of Recommendation",
+        "aliases": [
+          "recommendation letters",
+          "teacher recommendations",
+          "recs",
+          "letter of recommendation"
+        ],
+        "tier": "schooler",
+        "fact": "Counselors and teachers write recommendations."
+      },
+      {
+        "canonical": "Application Fee",
+        "aliases": [
+          "fee waiver",
+          "app fee"
+        ],
+        "tier": "rare",
+        "fact": "Colleges charge application fees or grant waivers."
+      },
+      {
+        "canonical": "Supplemental Essays",
+        "aliases": [
+          "supplements",
+          "supplemental essay"
+        ],
+        "tier": "rare",
+        "fact": "Many colleges require school-specific essays."
+      },
+      {
+        "canonical": "CSS Profile",
+        "aliases": [
+          "css",
+          "css profile form"
+        ],
+        "tier": "deep_cut",
+        "fact": "The CSS Profile is a financial aid form some private colleges require."
+      },
+      {
+        "canonical": "Naviance",
+        "aliases": [
+          "naviance account"
+        ],
+        "tier": "saxillio",
+        "fact": "Langley posts college visit lists in Naviance."
+      }
+    ]
+  },
+  {
+    "id": "family-nights",
+    "category": "School Life",
+    "prompt": "Name an orientation or information night at Langley.",
+    "sourceNote": "This Week at Langley (langleyhs.fcps.edu newsletters)",
+    "answers": [
+      {
+        "canonical": "Back to School Night",
+        "aliases": [
+          "back-to-school night",
+          "bts night"
+        ],
+        "tier": "plankton",
+        "fact": "Back to School Night is on September 8."
+      },
+      {
+        "canonical": "Senior Night",
+        "aliases": [
+          "senior college night",
+          "senior night program"
+        ],
+        "tier": "too_clever",
+        "fact": "Student Services hosts Senior Night for the Class of 2027 and their families."
+      },
+      {
+        "canonical": "Saxon Start",
+        "aliases": [
+          "saxon start program"
+        ],
+        "tier": "schooler",
+        "fact": "More than 200 new freshmen attended Saxon Start before the Class of 2030 began."
+      },
+      {
+        "canonical": "Transfer Family Orientation",
+        "aliases": [
+          "transfer orientation"
+        ],
+        "tier": "rare",
+        "fact": "Transfer Family Orientation for grades 9 to 12 is held in August."
+      },
+      {
+        "canonical": "Course Selection Night",
+        "aliases": [
+          "course selection",
+          "scheduling night"
+        ],
+        "tier": "schooler",
+        "fact": "Students choose next year's classes each winter."
+      },
+      {
+        "canonical": "College Essay Workshop",
+        "aliases": [
+          "college application workshop",
+          "essay workshop",
+          "college application essay workshop"
+        ],
+        "tier": "deep_cut",
+        "fact": "The $75 workshop is only for the Class of 2027."
+      },
+      {
+        "canonical": "Open House",
+        "aliases": [
+          "school open house"
+        ],
+        "tier": "saxillio",
+        "fact": "Open houses introduce the school to new families."
+      }
+    ]
+  }
+]
